@@ -2,7 +2,7 @@
 
 Title: Price Decline, Demand Decay, and Capital Recovery in the Frontier LLM Market
 Authors: Brandon Yee, Jacob Crainic
-Registration: release `prereg-v1.0` of the project repository `Nyxius-Labs/llm-capital-recovery`, archived on Zenodo with its own DOI. It cites the disclosure release `v0.1` (Zenodo, 2026-12-03, doi:10.5281/zenodo.24766800) and its correction `v0.1.1` (doi:10.5281/zenodo.24767029). The structure follows the OSF Preregistration template for secondary data. Read `01_disclosure_of_data_already_examined.md` first; it is part of this registration.
+Registration: release `prereg-v1.0` of the project repository `Nyxius-Labs/llm-capital-recovery`, archived on Zenodo with its own DOI. It cites the disclosure release `prereg-v0.1-disclosure` (Zenodo, 2026-12-03, doi:10.5281/zenodo.24766800) and its correction `prereg-v0.1.1-disclosure` (doi:10.5281/zenodo.24767029). The structure follows the OSF Preregistration template for secondary data. Read `01_disclosure_of_data_already_examined.md` first; it is part of this registration.
 
 ## 1. Research questions
 
