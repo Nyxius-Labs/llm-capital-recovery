@@ -42,11 +42,15 @@ Readings: report the share of flagships above break-even for each (multiplier, g
 
 ## 4. Data and sampling
 
-- Demand: model-by-week tokens and spend from the Balachandar–Matkovskyy panel and/or OpenRouter directly, plus our daily collector (`collector/collect_daily.py`, from 2026-12-02). **[DECIDE: which sources arrive before filing; if none, the confirmatory sample is the collector data only, and the minimum follow-up for a half-life is 6 months]**
+- Demand: the OpenRouter Datasets API panel (daily tokens for the top 50 models from 2025-01-01, plus tool-calling and category series; pulled 2026-12-03, after the v0.1 disclosure, and extended daily), model-by-week tokens and spend from the Balachandar–Matkovskyy panel and/or OpenRouter directly if they arrive, and our daily collector (`collector/run_daily.sh`, from 2026-12-02). **[DECIDE: which sources arrive before filing; if none, the confirmatory sample is the collector data only, and the minimum follow-up for a half-life is 6 months]**
 - Prices and quality: Artificial Analysis V2 API (free or Pro endpoint) and archived leaderboard snapshots; LMArena leaderboard dataset as robustness (break at 2025-05-20).
 - Training cost: Epoch `frontier_ai_models.csv`, cost columns (2023 USD); versions without estimates are imputed from training FLOP × Epoch FLOP/$ and flagged.
 - Market cross-check: Ramp AI Index token spend and volume shares, weekly from the collector.
 - Exclusions: free-only endpoints; versions listed fewer than 4 weeks; vision, image, audio, embedding and moderation models.
+
+## 4a. Uses of the confirmatory data before filing
+
+The Datasets API panel was pulled on 2026-12-03, after the v0.1 disclosure. Before this registration is filed it is used only to build the release calendar (`calendar/build_release_calendar.py`): for each model version, its first and last day in the top 50, its total tokens while in the top 50 (to decide which versions get hand-checked release dates), and whether a `:free` twin exists. No half-life, decay rate, share trajectory, decomposition or test statistic is computed on it before filing. Artificial Analysis snapshots (from 2026-12-03) are used for release dates and, in the analysis, for prices and quality.
 
 ## 5. Analysis plan
 
@@ -57,4 +61,4 @@ Readings: report the share of flagships above break-even for each (multiplier, g
 
 ## 6. Timeline
 
-Filing date: **[DECIDE]**. Data pulls beyond the disclosed exploratory data start only after filing.
+Filing date: **[DECIDE]**. Data collected after the v0.1 disclosure (2026-12-03) are not analyzed for outcomes before filing; the only uses before filing are listed in section 4a.

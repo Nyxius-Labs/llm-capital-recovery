@@ -25,7 +25,7 @@ How long does a frontier large language model earn revenue after its peak? How m
 | `collector/collect_daily.py` | Daily forward collector: OpenRouter model catalog and prices, OpenRouter rankings data blocks, Ramp AI Index |
 | `collector/backfill_datasets.py` | Backfill and daily extension from OpenRouter's documented Datasets API (top 50 models a day from 2025-01-01; tool-calling and category series) |
 | `collector/pull_artificial_analysis.py` | Daily snapshot of Artificial Analysis model data (release dates, indices, prices, speed) |
-| `calendar/` | Release calendar builder and derived tables: listing dates, product lines, same-lab successors, stealth endpoints |
+| `calendar/` | Release calendar (`release_calendar.csv`, built by `build_release_calendar.py`): every model version in the demand panel with product line, tier, release date and its source, stealth aliases and same-line successor. Review notes in `calendar/REVIEW.md`; sourced release dates and stealth reveals in `calendar/research/` |
 | `pilot/` | Exploratory pilot: half-lives from archived rankings, own-successor vs rival decomposition, OpenRouter vs Ramp check, power and retrodesign |
 
 Raw third-party captures (Internet Archive copies of OpenRouter and Ramp pages) and the collected data are not committed. The scripts rebuild them: they download only public pages and documented APIs.
