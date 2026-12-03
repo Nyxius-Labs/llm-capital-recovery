@@ -39,4 +39,4 @@ Announcement vs API-date gaps of 8–20 days with no lab date to settle them (St
 
 ## Pre-registration note
 
-The calendar uses the Datasets API panel only for first and last day in the top 50, total tokens (to prioritize hand-checks) and channel flags. No decay, share-trajectory or half-life statistic was computed; see section 4a of `preregistration/02_preregistration_draft.md`.
+The calendar uses the Datasets API panel only for first and last day in the top 50, total tokens (to prioritize hand-checks) and channel flags. No decay, share-trajectory or half-life statistic was computed; see section 4a of `preregistration/02_preregistration.md`.

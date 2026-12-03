@@ -20,7 +20,7 @@ How long does a frontier large language model earn revenue after its peak? How m
 
 | Path | What it is |
 |---|---|
-| `preregistration/` | Disclosure note and the pre-registration draft (the draft is a work in progress until `prereg-v1.0`) |
+| `preregistration/` | Disclosure note and the pre-registration text (proposed; filed when `prereg-v1.0` is released) |
 | `collector/run_daily.sh` | Daily run (cron 06:17 UTC and after reboot): the four steps below, then `health_check.py` (writes `data/HEALTH.txt`) |
 | `collector/collect_daily.py` | Daily forward collector: OpenRouter model catalog and prices, OpenRouter rankings data blocks, Ramp AI Index |
 | `collector/backfill_datasets.py` | Backfill and daily extension from OpenRouter's documented Datasets API (top 50 models a day from 2025-01-01; tool-calling and category series) |
