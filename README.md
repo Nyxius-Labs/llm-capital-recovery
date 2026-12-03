@@ -1,0 +1,35 @@
+# Price Decline, Demand Decay, and Capital Recovery in the Frontier LLM Market
+
+Brandon Yee and Jacob Crainic · proposed in collaboration with the Stanford Digital Economy Lab
+
+How long does a frontier large language model earn revenue after its peak? How much of the demand it loses goes to rival labs rather than to its own lab's next model? And does that revenue cover what the model cost to train? This repository holds the project's pre-registration, the code for the data collection and the feasibility pilot, and the derived tables. Each milestone is a GitHub release archived on Zenodo, which records the date independently and assigns a DOI.
+
+## Releases
+
+| Tag | Contents | Status |
+|---|---|---|
+| `prereg-v0.1-disclosure` | [`preregistration/01_disclosure_of_data_already_examined.md`](preregistration/01_disclosure_of_data_already_examined.md): every dataset examined in the feasibility pilot before registration. Analyses of those data are exploratory; data pulled after this release are confirmatory. | Next |
+| `prereg-v1.0` | Hypotheses, pre-registered ranges, estimators, sample rules and analysis plan; cites the v0.1 DOI | Planned |
+| `data-v1.0` | Public panel dataset (prices, token demand, training costs, release calendar) | Planned |
+| `paper-v1.0` | Working paper and replication code | Planned |
+
+## Repository layout
+
+| Path | What it is |
+|---|---|
+| `preregistration/` | Disclosure note and the pre-registration draft (the draft is a work in progress until `prereg-v1.0`) |
+| `collector/collect_daily.py` | Daily forward collector: OpenRouter model catalog and prices, OpenRouter rankings data blocks, Ramp AI Index |
+| `collector/backfill_datasets.py` | Backfill from OpenRouter's documented Datasets API (top 50 models a day from 2025-01-01; category series) |
+| `calendar/` | Release calendar builder and derived tables: listing dates, product lines, same-lab successors, stealth endpoints |
+| `pilot/` | Exploratory pilot: half-lives from archived rankings, own-successor vs rival decomposition, OpenRouter vs Ramp check, power and retrodesign |
+
+Raw third-party captures (Internet Archive copies of OpenRouter and Ramp pages) and the collected data are not committed. The scripts rebuild them: they download only public pages and documented APIs.
+
+## Data sources and citation
+
+- OpenRouter usage data: "Source: OpenRouter (openrouter.ai/rankings), as of {date}" (Datasets API data are CC BY 4.0).
+- Ramp AI Index (ramp.com/data/ai-index); Epoch AI model data (epoch.ai/data); Internet Archive Wayback Machine.
+
+## License
+
+Code: MIT ([LICENSE](LICENSE)). Documents and derived tables: CC BY 4.0 ([LICENSE-docs](LICENSE-docs)). Cite with [CITATION.cff](CITATION.cff) or the Zenodo DOI of the release you use.

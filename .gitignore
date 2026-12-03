@@ -1,0 +1,12 @@
+# collected data and raw third-party captures (rebuilt by the scripts; not redistributed)
+data/
+pilot/out/snaps/
+pilot/out/ramp_snaps/
+calendar/models_api_snaps/
+calendar/models_api_daily/
+# internal working notes (kept private)
+GATE_MEMO.md
+NEXT_STEPS.md
+# python
+__pycache__/
+*.pyc

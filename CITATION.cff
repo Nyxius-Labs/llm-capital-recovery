@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below, or cite the Zenodo DOI of the release you used."
+title: "Price Decline, Demand Decay, and Capital Recovery in the Frontier LLM Market"
+authors:
+  - family-names: Yee
+    given-names: Brandon
+  - family-names: Crainic
+    given-names: Jacob
+type: software
+license: MIT
+repository-code: "https://github.com/Nyxius-Labs/llm-capital-recovery"
+keywords:
+  - large language models
+  - AI economics
+  - pre-registration
+  - demand decay
+  - capital recovery

@@ -1,0 +1,417 @@
+lab,line,model_id,name,canonical_slug,listed,listed_source,preview_flag,prompt_usd_per_mtok,completion_usd_per_mtok,last_seen_snapshot,same_line_successor,successor_listed,stealth_or_preview_alias,ga_date_from_lab,variant_flag,core_version,needs_review
+openai,gpt-3.5,openai/gpt-3.5-turbo,,openai/gpt-3.5-turbo,2023-05-28,created,False,1.5,2.0,20261002,openai/text-davinci-002,<= 2023-07-26,,,False,gpt-3.5-turbo,
+openai,gpt-3.5,openai/gpt-3.5-turbo-0301,OpenAI: GPT-3.5 Turbo (older v0301),,2023-05-28,created,False,1.0,2.0,20241001,openai/text-davinci-002,<= 2023-07-26,,,False,gpt-3.5-turbo,
+openai,gpt-3.5,openai/gpt-3.5-turbo-0125,OpenAI: GPT-3.5 Turbo 16k,,2023-05-28,created,False,0.5,1.5,20250605,openai/text-davinci-002,<= 2023-07-26,,,False,gpt-3.5-turbo,
+openai,gpt-flagship,openai/gpt-4,,openai/gpt-4,2023-05-28,created,False,30.0,60.0,20261201,openai/gpt-4-turbo,2024-04-09,,,False,gpt-4,
+openai,gpt-flagship,openai/gpt-4-0314,,openai/gpt-4-0314,2023-05-28,created,False,30.0,60.0,20260201,openai/gpt-4-turbo,2024-04-09,,,False,gpt-4,
+meta-llama,,meta-llama/llama-2-13b-chat,,,2023-06-20,created,False,4.0,4.0,20250403,,,,,False,llama-2-13b,line
+meta-llama,,meta-llama/llama-2-70b-chat,,,2023-06-20,created,False,16.0,16.0,20250605,,,,,False,llama-2-70b,line
+google,palm,google/palm-2-chat-bison,,,2023-07-20,created,False,0.0,0.0,20250503,,,,,False,palm-2-bison,
+google,palm,google/palm-2-codechat-bison,,,2023-07-20,created,False,0.0,0.0,20250503,,,,,False,palm-2-codechat-bison,
+anthropic,claude-instant,anthropic/claude-instant-v1,,,<= 2023-07-26,first archived snapshot,False,1.63,5.51,20231203,anthropic/claude-instant-1.0,2023-07-28,,,False,claude-instant-v1,date
+anthropic,claude-instant,anthropic/claude-instant-v1-100k,,,<= 2023-07-26,first archived snapshot,False,1.63,5.51,20231203,anthropic/claude-instant-1.0,2023-07-28,,,False,claude-instant-v1-100k,date
+anthropic,claude-legacy,anthropic/claude-v1,,,<= 2023-07-26,first archived snapshot,False,11.02,32.68,20231203,anthropic/claude-1.2,2023-07-28,,,False,claude-v1,date
+anthropic,claude-legacy,anthropic/claude-v1-100k,,,<= 2023-07-26,first archived snapshot,False,11.02,32.68,20231203,anthropic/claude-1.2,2023-07-28,,,False,claude-v1-100k,date
+openai,gpt-3.5,openai/text-davinci-002,,,<= 2023-07-26,first archived snapshot,False,20.0,20.0,20231203,openai/gpt-3.5-turbo-16k,2023-08-28,,,False,text-davinci-002,date
+anthropic,claude-instant,anthropic/claude-instant-1.0,,,2023-07-28,created,False,1.63,5.51,20241104,anthropic/claude-instant-1.1,2023-11-22,,,False,claude-instant-1.0,
+anthropic,claude-instant,anthropic/claude-instant-1,Anthropic: Claude Instant v1,,2023-07-28,created,False,0.8,2.4,20241104,anthropic/claude-instant-1.1,2023-11-22,,,False,claude-instant-1,
+anthropic,claude-legacy,anthropic/claude-1.2,,,2023-07-28,created,False,11.02,32.68,20241104,anthropic/claude-2,2023-11-22,,,False,claude-1.2,
+anthropic,claude-legacy,anthropic/claude-2.0,Anthropic: Claude v2.0,anthropic/claude-2.0,2023-07-28,created,False,8.0,24.0,20250701,anthropic/claude-2,2023-11-22,,,False,claude-2.0,
+anthropic,claude-legacy,anthropic/claude-1,Anthropic: Claude v1,,2023-07-28,created,False,8.0,24.0,20241104,anthropic/claude-2,2023-11-22,,,False,claude-1,
+openai,gpt-3.5,openai/gpt-3.5-turbo-16k,,openai/gpt-3.5-turbo-16k,2023-08-28,created,False,3.0,4.0,20261201,openai/gpt-3.5-turbo-1106,2023-11-06,,,False,gpt-3.5-turbo-16k,
+openai,gpt-flagship,openai/gpt-4-32k,,,2023-08-28,created,False,60.0,120.0,20250605,openai/gpt-4-1106-preview,2023-11-06,,,True,gpt-4-32k,
+openai,gpt-flagship,openai/gpt-4-32k-0314,OpenAI: GPT-4 32k (older v0314),,2023-08-28,created,False,60.0,120.0,20250605,openai/gpt-4-1106-preview,2023-11-06,,,True,gpt-4-32k,
+mistralai,,mistralai/mistral-7b-instruct-v0.1,Mistral: Mistral 7B Instruct v0.1,mistralai/mistral-7b-instruct-v0.1,2023-09-28,created,False,0.2,0.2,20260201,,,,,False,mistral-7b-instruct-v0.1,line
+openai,gpt-3.5,openai/gpt-3.5-turbo-instruct,OpenAI: GPT-3.5 Turbo Instruct,openai/gpt-3.5-turbo-instruct,2023-09-28,created,False,1.5,2.0,20261002,openai/gpt-3.5-turbo-1106,2023-11-06,,,True,gpt-3.5-turbo-instruct,
+google,palm,google/palm-2-chat-bison-32k,Google: PaLM 2 Chat 32k,,2023-11-03,created,False,0.5,0.5,20250503,,,,,True,palm-2-bison-32k,
+google,palm,google/palm-2-codechat-bison-32k,Google: PaLM 2 Code Chat 32k,,2023-11-03,created,False,0.5,0.5,20250503,,,,,True,palm-2-codechat-bison-32k,
+openai,gpt-3.5,openai/gpt-3.5-turbo-1106,OpenAI: GPT-3.5 Turbo 16k (preview),,2023-11-06,created,False,1.0,2.0,20250605,,,,,False,gpt-3.5-turbo,
+openai,gpt-flagship,openai/gpt-4-1106-preview,OpenAI: GPT-4 Turbo (preview),openai/gpt-4-1106-preview,2023-11-06,created,True,10.0,30.0,20260606,openai/gpt-4-turbo,2024-04-09,,,False,gpt-4,
+openai,gpt-flagship,openai/gpt-4-vision-preview,OpenAI: GPT-4 Vision (preview),,2023-11-13,created,True,10.0,30.0,20241211,openai/gpt-4-turbo-preview,2024-01-25,,,True,gpt-4-vision,
+anthropic,claude-instant,anthropic/claude-instant-1.1,Anthropic: Claude Instant (older v1.1),,2023-11-22,created,False,0.8,2.4,20241104,anthropic/claude-instant-1.2,<= 2024-03-26,,,False,claude-instant-1.1,
+anthropic,claude-legacy,anthropic/claude-2,,anthropic/claude-2,2023-11-22,created,False,11.02,32.68,20250701,,,,,False,claude-2,
+anthropic,claude-legacy,anthropic/claude-2.1,Anthropic: Claude v2.1,anthropic/claude-2.1,2023-11-22,created,False,8.0,24.0,20250701,,,,,False,claude-2.1,
+meta-llama,,meta-llama/codellama-34b-instruct,Meta: CodeLlama 34B Instruct,,<= 2023-12-03,first archived snapshot,False,0.35,1.4,20240619,,,,,True,codellama-34b-instruct,line
+mistralai,,mistralai/mixtral-8x7b,Mixtral 8x7B (base),,2023-12-10,created,False,0.54,0.54,20250403,,,,,False,mixtral-8x7b,line
+mistralai,,mistralai/mixtral-8x7b-instruct,Mixtral 8x7B Instruct,mistralai/mixtral-8x7b-instruct,2023-12-10,created,False,0.27,0.27,20260201,,,,,True,mixtral-8x7b-instruct,line
+google,gemini-pro,google/gemini-pro,Google: Gemini Pro 1.0,,2023-12-13,created,False,0.125,0.375,20250403,google/gemini-pro-1.5,2024-04-09,,,False,gemini,
+google,gemini-pro,google/gemini-pro-vision,Google: Gemini Pro Vision 1.0,,2023-12-13,created,False,0.125,0.375,20250503,google/gemini-pro-1.5,2024-04-09,,,True,gemini-vision,
+mistralai,,mistralai/mistral-7b-instruct-v0.2,Mistral: Mistral 7B Instruct v0.2,mistralai/mistral-7b-instruct-v0.2,2023-12-28,created,False,0.07,0.07,20260201,,,,,False,mistral-7b-instruct-v0.2,line
+mistralai,,mistralai/mistral-tiny,Mistral Tiny,mistralai/mistral-tiny,2024-01-10,created,False,0.25,0.25,20260201,,,,,False,mistral-tiny,line
+mistralai,,mistralai/mistral-small,Mistral Small,mistralai/mistral-small,2024-01-10,created,False,2.0,6.0,20250904,,,,,False,mistral-small,line
+mistralai,,mistralai/mistral-medium,Mistral Medium,,2024-01-10,created,False,2.7,8.1,20250605,,,,,False,mistral-medium,line
+openai,gpt-3.5,openai/gpt-3.5-turbo-0613,OpenAI: GPT-3.5 Turbo (older v0613),openai/gpt-3.5-turbo-0613,2024-01-25,created,False,1.0,2.0,20261201,,,,,False,gpt-3.5-turbo,
+openai,gpt-flagship,openai/gpt-4-turbo-preview,OpenAI: GPT-4 Turbo,openai/gpt-4-turbo-preview,2024-01-25,created,True,10.0,30.0,20260902,openai/gpt-4-turbo,2024-04-09,,,False,gpt-4,
+google,gemma,google/gemma-7b-it,Google: Gemma 7B,,2024-02-22,created,False,0.13,0.13,20250303,google/gemma-2-9b-it,2024-06-28,,,False,gemma-7b-it,
+mistralai,,mistralai/mistral-large,Mistral Large,mistralai/mistral-large,2024-02-26,created,False,8.0,24.0,20261201,,,,,False,mistral-large,line
+anthropic,claude-opus,anthropic/claude-3-opus,Anthropic: Claude 3 Opus,anthropic/claude-3-opus,2024-03-05,created,False,15.0,75.0,20250904,anthropic/claude-opus-4,2025-05-22,,,False,claude-3-opus,
+anthropic,claude-sonnet,anthropic/claude-3-sonnet,Anthropic: Claude 3 Sonnet,anthropic/claude-3-sonnet,2024-03-05,created,False,3.0,15.0,20250701,anthropic/claude-3.5-sonnet,2024-06-20,,,False,claude-3-sonnet,
+anthropic,claude-haiku,anthropic/claude-3-haiku,Anthropic: Claude 3 Haiku,anthropic/claude-3-haiku,2024-03-13,created,False,0.25,1.25,20260902,anthropic/claude-3.5-haiku-20241022,2024-11-04,,,False,claude-3-haiku,
+anthropic,claude-instant,anthropic/claude-instant-1.2,Anthropic: Claude Instant v1.2,,<= 2024-03-26,first archived snapshot,False,0.8,2.4,20240418,,,,,False,claude-instant-1.2,date
+google,gemini-pro,google/gemini-pro-1.5,Google: Gemini Pro 1.5 (preview),google/gemini-pro-1.5,2024-04-09,created,False,2.5,7.5,20250904,google/gemini-2.5-pro-exp-03-25,2025-03-25,,,False,gemini-1.5,
+openai,gpt-flagship,openai/gpt-4-turbo,OpenAI: GPT-4 Turbo,openai/gpt-4-turbo,2024-04-09,created,False,10.0,30.0,20261002,openai/gpt-4o,2024-05-13,,,False,gpt-4-turbo,
+mistralai,,mistralai/mixtral-8x22b-instruct,Mistral: Mixtral 8x22B Instruct,mistralai/mixtral-8x22b-instruct,2024-04-17,created,False,0.65,0.65,20261201,,,,,True,mixtral-8x22b-instruct,line
+meta-llama,,meta-llama/llama-3-8b-instruct,Meta: Llama 3 8B Instruct,meta-llama/llama-3-8b-instruct,2024-04-18,created,False,0.1,0.1,20260606,,,,,True,llama-3-8b-instruct,line
+meta-llama,,meta-llama/llama-3-70b-instruct,Meta: Llama 3 70B Instruct,meta-llama/llama-3-70b-instruct,2024-04-18,created,False,0.59,0.79,20260606,,,,,True,llama-3-70b-instruct,line
+mistralai,,mistralai/mixtral-8x22b,Mistral: Mixtral 8x22B (base),,<= 2024-04-18,first archived snapshot,False,0.9,0.9,20240619,,,,,False,mixtral-8x22b,line
+qwen,qwen-top,qwen/qwen-110b-chat,Qwen 1.5 110B Chat,,2024-05-09,created,False,1.62,1.62,20241001,qwen/qvq-72b-preview,2024-12-25,,,False,qwen-110b,
+qwen,qwen-top,qwen/qwen-72b-chat,Qwen 1.5 72B Chat,,2024-05-09,created,False,0.9,0.9,20241001,qwen/qvq-72b-preview,2024-12-25,,,False,qwen-72b,
+meta-llama,,meta-llama/llama-3-8b,Meta: Llama 3 8B (Base),,2024-05-13,created,False,0.18,0.18,20250303,,,,,False,llama-3-8b,line
+meta-llama,,meta-llama/llama-3-70b,Meta: Llama 3 70B (Base),,2024-05-13,created,False,0.81,0.81,20250303,,,,,False,llama-3-70b,line
+openai,gpt-flagship,openai/gpt-4o,OpenAI: GPT-4o,openai/gpt-4o,2024-05-13,created,False,5.0,15.0,20261201,openai/gpt-4.5-preview,2025-02-27,,,False,gpt-4o,
+openai,gpt-flagship,openai/gpt-4o-2024-05-13,OpenAI: GPT-4o (2024-05-13),openai/gpt-4o-2024-05-13,2024-05-13,created,False,5.0,15.0,20261201,openai/gpt-4.5-preview,2025-02-27,,,False,gpt-4o,
+deepseek,,deepseek/deepseek-coder,DeepSeek-Coder-V2,,2024-05-14,created,False,0.14,0.28,20250503,,,,,False,deepseek-coder,line
+deepseek,deepseek-v,deepseek/deepseek-chat,DeepSeek-V2 Chat,deepseek/deepseek-chat-v3,2024-05-14,created,False,0.14,0.28,20261201,deepseek/deepseek-chat-v3-0324,2025-03-24,,,False,deepseek,
+deepseek,deepseek-v,deepseek/deepseek-chat-v2.5,DeepSeek V2.5,,2024-05-14,created,False,2.0,2.0,20250303,deepseek/deepseek-chat-v3-0324,2025-03-24,,,False,deepseek-v2.5,
+google,gemini-flash,google/gemini-flash-1.5,Google: Gemini Flash 1.5 (preview),google/gemini-flash-1.5,2024-05-14,created,False,0.25,0.75,20250904,google/gemini-flash-8b-1.5-exp,2024-08-28,,,False,gemini-flash-1.5,
+mistralai,,mistralai/mistral-7b-instruct,Mistral 7B Instruct,mistralai/mistral-7b-instruct,2024-05-27,created,False,0.0,0.0,20260201,,,,,True,mistral-7b-instruct,line
+mistralai,,mistralai/mistral-7b-instruct-v0.3,Mistral: Mistral 7B Instruct v0.3,mistralai/mistral-7b-instruct-v0.3,2024-05-27,created,False,0.07,0.07,20260201,,,,,False,mistral-7b-instruct-v0.3,line
+qwen,qwen-top,qwen/qwen-2-72b-instruct,Qwen 2 72B Instruct,qwen/qwen-2-72b-instruct,2024-06-07,created,False,0.59,0.79,20250812,qwen/qvq-72b-preview,2024-12-25,,,True,qwen-2-72b-instruct,
+meta-llama,,meta-llama/codellama-70b-instruct,Meta: CodeLlama 70B Instruct,,<= 2024-06-19,first archived snapshot,False,0.81,0.81,20240619,,,,,True,codellama-70b-instruct,line
+qwen,,qwen/qwen-32b-chat,Qwen 1.5 32B Chat,,<= 2024-06-19,first archived snapshot,False,0.72,0.72,20240619,,,,,False,qwen-32b,line
+qwen,,qwen/qwen-14b-chat,Qwen 1.5 14B Chat,,<= 2024-06-19,first archived snapshot,False,0.27,0.27,20240619,,,,,False,qwen-14b,line
+qwen,,qwen/qwen-7b-chat,Qwen 1.5 7B Chat,,<= 2024-06-19,first archived snapshot,False,0.18,0.18,20240619,,,,,False,qwen-7b,line
+qwen,,qwen/qwen-4b-chat,Qwen 1.5 4B Chat,,<= 2024-06-19,first archived snapshot,False,0.09,0.09,20240619,,,,,False,qwen-4b,line
+anthropic,claude-sonnet,anthropic/claude-3.5-sonnet,Anthropic: Claude 3.5 Sonnet,anthropic/claude-3.5-sonnet,2024-06-20,created,False,3.0,15.0,20260201,anthropic/claude-3.7-sonnet,2025-02-24,,,False,claude-3.5-sonnet,
+anthropic,claude-sonnet,anthropic/claude-3.5-sonnet-20240620,Anthropic: Claude 3.5 Sonnet (2024-06-20),anthropic/claude-3.5-sonnet-20240620,2024-06-20,created,False,3.0,15.0,20250904,anthropic/claude-3.7-sonnet,2025-02-24,,,False,claude-3.5-sonnet,
+google,gemma,google/gemma-2-9b-it,Google: Gemma 2 9B,google/gemma-2-9b-it,2024-06-28,created,False,0.06,0.06,20260201,google/gemma-2-27b-it,2024-07-13,,,False,gemma-2-9b-it,
+google,gemma,google/gemma-2-27b-it,Google: Gemma 2 27B,google/gemma-2-27b-it,2024-07-13,created,False,0.27,0.27,20261201,google/gemma-3-27b-it,2025-03-12,,,False,gemma-2-27b-it,
+qwen,,qwen/qwen-2-7b-instruct,Qwen 2 7B Instruct,,2024-07-16,created,False,0.055,0.055,20250403,,,,,True,qwen-2-7b-instruct,line
+openai,gpt-mini,openai/gpt-4o-mini-2024-07-18,OpenAI: GPT-4o-mini (2024-07-18),openai/gpt-4o-mini-2024-07-18,2024-07-18,created,False,0.15,0.6,20261201,openai/gpt-4.1-mini,2025-04-14,,,False,gpt-4o-mini,
+openai,gpt-mini,openai/gpt-4o-mini,OpenAI: GPT-4o-mini,openai/gpt-4o-mini,2024-07-18,created,False,0.15,0.6,20261201,openai/gpt-4.1-mini,2025-04-14,,,False,gpt-4o-mini,
+mistralai,,mistralai/codestral-mamba,Mistral: Codestral Mamba,,2024-07-19,created,False,0.25,0.25,20250503,,,,,False,codestral-mamba,line
+mistralai,,mistralai/mistral-nemo,Mistral: Mistral Nemo,mistralai/mistral-nemo,2024-07-19,created,False,0.13,0.13,20261201,,,,,False,mistral-nemo,line
+meta-llama,,meta-llama/llama-3.1-70b-instruct,Meta: Llama 3.1 70B Instruct,meta-llama/llama-3.1-70b-instruct,2024-07-23,created,False,0.3,0.3,20261201,,,,,True,llama-3.1-70b-instruct,line
+meta-llama,,meta-llama/llama-3.1-8b-instruct,Meta: Llama 3.1 8B Instruct,meta-llama/llama-3.1-8b-instruct,2024-07-23,created,False,0.055,0.055,20261201,,,,,True,llama-3.1-8b-instruct,line
+meta-llama,,meta-llama/llama-3.1-405b-instruct,Meta: Llama 3.1 405B Instruct,meta-llama/llama-3.1-405b-instruct,2024-07-23,created,False,1.79,1.79,20260201,,,,,True,llama-3.1-405b-instruct,line
+google,gemini-pro,google/gemini-pro-1.5-exp,Google: Gemini Pro 1.5 Experimental,,2024-08-01,created,True,0.0,0.0,20250117,google/gemini-2.5-pro-exp-03-25,2025-03-25,,,False,gemini-1.5,
+meta-llama,,meta-llama/llama-3.1-405b,Meta: Llama 3.1 405B (base),meta-llama/llama-3.1-405b,2024-08-02,created,False,2.0,2.0,20260201,,,,,False,llama-3.1-405b,line
+openai,gpt-flagship,openai/gpt-4o-2024-08-06,OpenAI: GPT-4o (2024-08-06),openai/gpt-4o-2024-08-06,2024-08-06,created,False,2.5,10.0,20261201,openai/gpt-4.5-preview,2025-02-27,,,False,gpt-4o,
+openai,gpt-flagship,openai/chatgpt-4o-latest,OpenAI: ChatGPT-4o,openai/chatgpt-4o-latest,2024-08-14,created,False,5.0,15.0,20260201,openai/gpt-4o-2024-11-20,2024-11-20,,,True,chatgpt-4o,
+google,gemini-flash,google/gemini-flash-8b-1.5-exp,Google: Gemini Flash 8B 1.5 Experimental,,2024-08-28,created,True,0.0,0.0,20241001,google/gemini-flash-1.5-8b,2024-10-03,,,False,gemini-flash-8b-1.5,
+google,gemini-flash,google/gemini-flash-1.5-exp,Google: Gemini Flash 1.5 Experimental,,2024-08-28,created,True,0.0,0.0,20250117,google/gemini-flash-1.5-8b,2024-10-03,,,False,gemini-flash-1.5,
+google,gemini-flash,google/gemini-flash-1.5-8b-exp,Google: Gemini Flash 8B 1.5 Experimental,,2024-08-28,created,True,0.0,0.0,20250503,google/gemini-2.0-flash-001,2025-02-05,,,False,gemini-flash-1.5-8b,
+mistralai,,mistralai/pixtral-12b,Mistral: Pixtral 12B,mistralai/pixtral-12b,2024-09-10,created,False,0.1,0.1,20260201,,,,,False,pixtral-12b,line
+openai,o-mini,openai/o1-mini-2024-09-12,OpenAI: o1-mini (2024-09-12),openai/o1-mini-2024-09-12,2024-09-12,created,False,3.0,12.0,20250904,openai/o3-mini,2025-01-31,,,False,o1-mini,
+openai,o-mini,openai/o1-mini,OpenAI: o1-mini,openai/o1-mini,2024-09-12,created,False,3.0,12.0,20250904,openai/o3-mini,2025-01-31,,,False,o1-mini,
+openai,o-series,openai/o1-preview-2024-09-12,OpenAI: o1-preview (2024-09-12),openai/o1-preview-2024-09-12,2024-09-12,created,True,15.0,60.0,20250701,openai/o3,2025-04-16,,,False,o1,
+openai,o-series,openai/o1-preview,OpenAI: o1-preview,openai/o1-preview,2024-09-12,created,True,15.0,60.0,20250701,openai/o3,2025-04-16,,,False,o1,
+qwen,qwen-top,qwen/qwen-2.5-72b-instruct,Qwen2.5 72B Instruct,qwen/qwen-2.5-72b-instruct,2024-09-19,created,False,0.35,0.4,20261201,qwen/qvq-72b-preview,2024-12-25,,,True,qwen-2.5-72b-instruct,
+meta-llama,,meta-llama/llama-3.2-3b-instruct,Meta: Llama 3.2 3B Instruct,meta-llama/llama-3.2-3b-instruct,2024-09-25,created,False,0.03,0.05,20261201,,,,,True,llama-3.2-3b-instruct,line
+meta-llama,,meta-llama/llama-3.2-1b-instruct,Meta: Llama 3.2 1B Instruct,meta-llama/llama-3.2-1b-instruct,2024-09-25,created,False,0.01,0.02,20261101,,,,,True,llama-3.2-1b-instruct,line
+meta-llama,,meta-llama/llama-3.2-90b-vision-instruct,Meta: Llama 3.2 90B Vision Instruct,meta-llama/llama-3.2-90b-vision-instruct,2024-09-25,created,False,0.35,0.4,20250904,,,,,True,llama-3.2-90b-vision-instruct,line
+meta-llama,,meta-llama/llama-3.2-11b-vision-instruct,Meta: Llama 3.2 11B Vision Instruct,meta-llama/llama-3.2-11b-vision-instruct,2024-09-25,created,False,0.055,0.055,20260606,,,,,True,llama-3.2-11b-vision-instruct,line
+google,gemini-flash,google/gemini-flash-1.5-8b,Google: Gemini 1.5 Flash-8B,google/gemini-flash-1.5-8b,2024-10-03,created,False,0.0375,0.15,20250904,google/gemini-2.0-flash-001,2025-02-05,,,False,gemini-flash-1.5-8b,
+qwen,,qwen/qwen-2.5-7b-instruct,Qwen2.5 7B Instruct,qwen/qwen-2.5-7b-instruct,2024-10-16,created,False,0.27,0.27,20261101,,,,,True,qwen-2.5-7b-instruct,line
+mistralai,,mistralai/ministral-8b,Ministral 8B,mistralai/ministral-8b,2024-10-17,created,False,0.1,0.1,20260201,,,,,False,ministral-8b,line
+mistralai,,mistralai/ministral-3b,Ministral 3B,mistralai/ministral-3b,2024-10-17,created,False,0.04,0.04,20260201,,,,,False,ministral-3b,line
+x-ai,grok,x-ai/grok-beta,xAI: Grok Beta,x-ai/grok-beta,2024-10-20,created,True,5.0,15.0,20250701,x-ai/grok-2-1212,2024-12-15,,,False,grok,
+anthropic,claude-haiku,anthropic/claude-3.5-haiku-20241022,Anthropic: Claude 3.5 Haiku (2024-10-22),anthropic/claude-3-5-haiku-20241022,2024-11-04,created,False,0.8,4.0,20250904,anthropic/claude-haiku-4.5,2025-10-15,,,False,claude-3.5-haiku,
+anthropic,claude-haiku,anthropic/claude-3.5-haiku,Anthropic: Claude 3.5 Haiku,anthropic/claude-3-5-haiku,2024-11-04,created,False,0.8,4.0,20260606,anthropic/claude-haiku-4.5,2025-10-15,,,False,claude-3.5-haiku,
+qwen,qwen-coder,qwen/qwen-2.5-coder-32b-instruct,Qwen2.5 Coder 32B Instruct,qwen/qwen-2.5-coder-32b-instruct,2024-11-11,created,False,0.08,0.18,20261201,qwen/qwen3-coder,2025-07-23,,,True,qwen-2.5-coder-32b-instruct,
+mistralai,,mistralai/mistral-large-2411,Mistral Large 2411,mistralai/mistral-large-2411,2024-11-19,created,False,2.0,6.0,20260201,,,,,False,mistral-large,line
+mistralai,,mistralai/mistral-large-2407,Mistral Large 2407,mistralai/mistral-large-2407,2024-11-19,created,False,2.0,6.0,20261201,,,,,False,mistral-large,line
+mistralai,,mistralai/pixtral-large-2411,Mistral: Pixtral Large 2411,mistralai/pixtral-large-2411,2024-11-19,created,False,2.0,6.0,20260201,,,,,False,pixtral-large,line
+x-ai,grok,x-ai/grok-vision-beta,xAI: Grok Vision Beta,x-ai/grok-vision-beta,2024-11-19,created,True,5.0,15.0,20250904,x-ai/grok-2-1212,2024-12-15,,,True,grok-vision,
+openai,gpt-flagship,openai/gpt-4o-2024-11-20,OpenAI: GPT-4o (2024-11-20),openai/gpt-4o-2024-11-20,2024-11-20,created,False,2.5,10.0,20261201,openai/gpt-4.5-preview,2025-02-27,,,False,gpt-4o,
+qwen,,qwen/qwq-32b-preview,Qwen: QwQ 32B Preview,qwen/qwq-32b-preview,2024-11-28,created,True,0.15,0.6,20250904,,,,,False,qwq-32b,line
+amazon,,amazon/nova-lite-v1,Amazon: Nova Lite 1.0,amazon/nova-lite-v1,2024-12-05,created,False,0.06,0.24,20261201,,,,,False,nova-lite-v1,line
+amazon,,amazon/nova-micro-v1,Amazon: Nova Micro 1.0,amazon/nova-micro-v1,2024-12-05,created,False,0.035,0.14,20261201,,,,,False,nova-micro-v1,line
+amazon,,amazon/nova-pro-v1,Amazon: Nova Pro 1.0,amazon/nova-pro-v1,2024-12-05,created,False,0.8,3.2,20261201,,,,,False,nova-v1,line
+meta-llama,,meta-llama/llama-3.3-70b-instruct,Meta: Llama 3.3 70B Instruct,meta-llama/llama-3.3-70b-instruct,2024-12-06,created,False,0.13,0.4,20261201,,,,,True,llama-3.3-70b-instruct,line
+x-ai,grok,x-ai/grok-2-vision-1212,xAI: Grok 2 Vision 1212,x-ai/grok-2-vision-1212,2024-12-15,created,False,2.0,10.0,20250904,x-ai/grok-3-beta,2025-04-09,,,True,grok-2-vision,
+x-ai,grok,x-ai/grok-2-1212,xAI: Grok 2 1212,x-ai/grok-2-1212,2024-12-15,created,False,2.0,10.0,20250904,x-ai/grok-3-beta,2025-04-09,,,False,grok-2,
+openai,o-series,openai/o1,OpenAI: o1,openai/o1-2024-12-17,2024-12-17,created,False,15.0,60.0,20261002,openai/o3,2025-04-16,,,False,o1,
+qwen,qwen-top,qwen/qvq-72b-preview,Qwen: QvQ 72B Preview,,2024-12-25,created,True,0.25,0.5,20250303,qwen/qwen-plus,2025-02-01,,,False,qvq-72b,
+mistralai,,mistralai/codestral-2501,Mistral: Codestral 2501,mistralai/codestral-2501,2025-01-14,created,False,0.3,0.9,20250904,,,,,False,codestral,line
+minimax,minimax,minimax/minimax-01,MiniMax: MiniMax-01,minimax/minimax-01,2025-01-15,created,False,0.2,1.1,20261101,minimax/minimax-m1,2025-06-17,,,False,minimax-01,
+deepseek,deepseek-r1,deepseek/deepseek-r1,DeepSeek: R1,deepseek/deepseek-r1,2025-01-20,created,False,0.8,2.4,20261002,deepseek/deepseek-r1-distill-llama-70b,2025-01-23,,,False,deepseek-r1,
+deepseek,deepseek-r1,deepseek/deepseek-r1-distill-llama-70b,DeepSeek: R1 Distill Llama 70B,deepseek/deepseek-r1-distill-llama-70b,2025-01-23,created,False,0.23,0.69,20260902,deepseek/deepseek-r1-distill-qwen-32b,2025-01-29,,,False,deepseek-r1-distill-llama-70b,
+deepseek,deepseek-r1,deepseek/deepseek-r1-distill-qwen-32b,DeepSeek: R1 Distill Qwen 32B,deepseek/deepseek-r1-distill-qwen-32b,2025-01-29,created,False,0.12,0.18,20260606,deepseek/deepseek-r1-distill-qwen-1.5b,2025-01-31,,,False,deepseek-r1-distill-qwen-32b,
+deepseek,deepseek-r1,deepseek/deepseek-r1-distill-qwen-14b,DeepSeek: R1 Distill Qwen 14B,deepseek/deepseek-r1-distill-qwen-14b,2025-01-29,created,False,0.15,0.15,20250904,deepseek/deepseek-r1-distill-qwen-1.5b,2025-01-31,,,False,deepseek-r1-distill-qwen-14b,
+mistralai,,mistralai/mistral-small-24b-instruct-2501,Mistral: Mistral Small 3,mistralai/mistral-small-24b-instruct-2501,2025-01-30,created,False,0.07,0.14,20261201,,,,,False,mistral-small-24b-instruct,line
+deepseek,deepseek-r1,deepseek/deepseek-r1-distill-qwen-1.5b,DeepSeek: R1 Distill Qwen 1.5B,deepseek/deepseek-r1-distill-qwen-1.5b,2025-01-31,created,False,0.18,0.18,20250812,deepseek/deepseek-r1-distill-llama-8b,2025-02-07,,,False,deepseek-r1-distill-qwen-1.5b,
+openai,o-mini,openai/o3-mini,OpenAI: o3 Mini,openai/o3-mini-2025-01-31,2025-01-31,created,False,1.1,4.4,20261002,openai/o4-mini,2025-04-16,,,False,o3-mini,
+qwen,,qwen/qwen-turbo,Qwen: Qwen-Turbo,qwen/qwen-turbo-2024-11-01,2025-02-01,created,False,0.05,0.2,20260201,,,,,False,qwen-turbo,line
+qwen,qwen-top,qwen/qwen-plus,Qwen: Qwen-Plus,qwen/qwen-plus-2025-01-25,2025-02-01,created,False,0.4,1.2,20261201,qwen/qwen3-235b-a22b,2025-04-28,,,False,qwen-plus,
+qwen,qwen-top,qwen/qwen-max,Qwen: Qwen-Max ,qwen/qwen-max-2025-01-25,2025-02-01,created,False,1.6,6.4,20260201,qwen/qwen3-235b-a22b,2025-04-28,,,False,qwen-max,
+google,gemini-flash,google/gemini-2.0-flash-001,Google: Gemini Flash 2.0,google/gemini-2.0-flash-001,2025-02-05,created,False,0.1,0.4,20260201,google/gemini-2.5-flash-preview,2025-04-17,,,False,gemini-2.0-flash-001,
+deepseek,deepseek-r1,deepseek/deepseek-r1-distill-llama-8b,DeepSeek: R1 Distill Llama 8B,deepseek/deepseek-r1-distill-llama-8b,2025-02-07,created,False,0.04,0.04,20250904,deepseek/deepseek-r1-0528,2025-05-28,,,False,deepseek-r1-distill-llama-8b,
+openai,o-mini,openai/o3-mini-high,OpenAI: o3 Mini High,openai/o3-mini-high-2025-01-31,2025-02-12,created,False,1.1,4.4,20261002,openai/o4-mini,2025-04-16,,,True,o3-mini-high,
+mistralai,,mistralai/mistral-saba,Mistral: Saba,mistralai/mistral-saba-2502,2025-02-17,created,False,0.2,0.6,20261201,,,,,False,mistral-saba,line
+anthropic,claude-sonnet,anthropic/claude-3.7-sonnet,Anthropic: Claude 3.7 Sonnet,anthropic/claude-3-7-sonnet-20250219,2025-02-24,created,False,3.0,15.0,20260201,anthropic/claude-sonnet-4,2025-05-22,,,False,claude-3.7-sonnet,
+google,gemini-flash-lite,google/gemini-2.0-flash-lite-001,Google: Gemini 2.0 Flash Lite,google/gemini-2.0-flash-lite-001,2025-02-25,created,False,0.075,0.3,20260201,google/gemini-2.5-flash-lite-preview-06-17,2025-06-17,,,False,gemini-2.0-flash-lite-001,
+openai,gpt-flagship,openai/gpt-4.5-preview,OpenAI: GPT-4.5 (Preview),openai/gpt-4.5-preview-2025-02-27,2025-02-27,created,True,75.0,150.0,20250701,openai/gpt-4.1,2025-04-14,,,False,gpt-4.5,
+qwen,,qwen/qwen2.5-32b-instruct,Qwen: Qwen2.5 32B Instruct,,2025-03-03,created,False,0.79,0.79,20250403,,,,,True,qwen2.5-32b-instruct,line
+qwen,,qwen/qwq-32b,Qwen: QwQ 32B,qwen/qwq-32b,2025-03-05,created,False,0.12,0.18,20260201,,,,,False,qwq-32b,line
+google,gemma,google/gemma-3-27b-it,Google: Gemma 3 27B,google/gemma-3-27b-it,2025-03-12,created,False,0.1,0.2,20261201,google/gemma-3-4b-it,2025-03-13,,,False,gemma-3-27b-it,
+google,gemma,google/gemma-3-4b-it,Google: Gemma 3 4B,google/gemma-3-4b-it,2025-03-13,created,False,0.02,0.04,20261201,google/gemma-3n-e4b-it,2025-05-20,,,False,gemma-3-4b-it,
+google,gemma,google/gemma-3-12b-it,Google: Gemma 3 12B,google/gemma-3-12b-it,2025-03-13,created,False,0.05,0.1,20261201,google/gemma-3n-e4b-it,2025-05-20,,,False,gemma-3-12b-it,
+mistralai,,mistralai/mistral-small-3.1-24b-instruct,Mistral: Mistral Small 3.1 24B,mistralai/mistral-small-3.1-24b-instruct-2503,2025-03-17,created,False,0.1,0.3,20261201,,,,,True,mistral-small-3.1-24b-instruct,line
+openai,o-series,openai/o1-pro,OpenAI: o1-pro,openai/o1-pro,2025-03-19,created,False,150.0,600.0,20261002,openai/o3,2025-04-16,,,False,o1,
+deepseek,deepseek-v,deepseek/deepseek-chat-v3-0324,DeepSeek: DeepSeek V3 0324,deepseek/deepseek-chat-v3-0324,2025-03-24,created,False,0.27,1.1,20261201,deepseek/deepseek-chat-v3.1,2025-08-21,,,False,deepseek-v3,
+google,gemini-pro,google/gemini-2.5-pro-exp-03-25,Google: Gemini 2.5 Pro Experimental,google/gemini-2.5-pro-exp-03-25,2025-03-25,created,True,0.0,0.0,20250904,google/gemini-3-pro-preview,2025-11-18,,,False,gemini-2.5,
+deepseek,deepseek-v,deepseek/deepseek-v3-base,DeepSeek: DeepSeek V3 Base,deepseek/deepseek-v3-base,2025-03-29,created,False,0.1999,0.8001,20250812,deepseek/deepseek-chat-v3.1,2025-08-21,,,True,deepseek-v3-base,
+meta-llama,,meta-llama/llama-4-maverick,Meta: Llama 4 Maverick,meta-llama/llama-4-maverick-17b-128e-instruct,2025-04-05,created,False,0.17,0.6,20261201,,,,,False,llama-4-maverick,line
+meta-llama,,meta-llama/llama-4-scout,Meta: Llama 4 Scout,meta-llama/llama-4-scout-17b-16e-instruct,2025-04-05,created,False,0.08,0.3,20261201,,,,,False,llama-4-scout,line
+x-ai,grok,x-ai/grok-3-beta,xAI: Grok 3 Beta,x-ai/grok-3-beta,2025-04-09,created,True,3.0,15.0,20260201,x-ai/grok-4,2025-07-09,,,False,grok-3,
+x-ai,grok-fast,x-ai/grok-3-mini-beta,xAI: Grok 3 Mini Beta,x-ai/grok-3-mini-beta,2025-04-09,created,True,0.3,0.5,20260201,,,,,False,grok-3-mini,
+openai,gpt-flagship,openai/gpt-4.1,OpenAI: GPT-4.1,openai/gpt-4.1-2025-04-14,2025-04-14,created,False,2.0,8.0,20261201,openai/gpt-5-chat,2025-08-07,,,False,gpt-4.1,
+openai,gpt-mini,openai/gpt-4.1-mini,OpenAI: GPT-4.1 Mini,openai/gpt-4.1-mini-2025-04-14,2025-04-14,created,False,0.4,1.6,20261201,openai/gpt-5-mini,2025-08-07,,,False,gpt-4.1-mini,
+openai,gpt-nano,openai/gpt-4.1-nano,OpenAI: GPT-4.1 Nano,openai/gpt-4.1-nano-2025-04-14,2025-04-14,created,False,0.1,0.4,20261201,openai/gpt-5-nano,2025-08-07,,,False,gpt-4.1-nano,
+qwen,qwen-coder,qwen/qwen2.5-coder-7b-instruct,Qwen: Qwen2.5 Coder 7B Instruct,qwen/qwen2.5-coder-7b-instruct,2025-04-15,created,False,0.01,0.03,20260201,qwen/qwen3-coder,2025-07-23,,,True,qwen2.5-coder-7b-instruct,
+openai,o-mini,openai/o4-mini-high,OpenAI: o4 Mini High,openai/o4-mini-high-2025-04-16,2025-04-16,created,False,1.1,4.4,20261002,,,,,True,o4-mini-high,
+openai,o-mini,openai/o4-mini,OpenAI: o4 Mini,openai/o4-mini-2025-04-16,2025-04-16,created,False,1.1,4.4,20261002,,,,,False,o4-mini,
+openai,o-series,openai/o3,OpenAI: o3,openai/o3-2025-04-16,2025-04-16,created,False,10.0,40.0,20261201,,,,,False,o3,
+google,gemini-flash,google/gemini-2.5-flash-preview,Google: Gemini 2.5 Flash Preview,google/gemini-2.5-flash-preview-04-17,2025-04-17,created,True,0.15,0.6,20250701,google/gemini-2.5-flash-preview-09-2025,2025-09-25,,,False,gemini-2.5-flash,
+google,gemini-pro,google/gemini-2.5-pro-preview-03-25,Google: Gemini 2.5 Pro Preview,,2025-04-17,created,True,1.25,10.0,20250503,google/gemini-3-pro-preview,2025-11-18,,,False,gemini-2.5,
+qwen,,qwen/qwen3-30b-a3b,Qwen: Qwen3 30B A3B,qwen/qwen3-30b-a3b-04-28,2025-04-28,created,False,0.1,0.3,20261201,,,,,False,qwen3-30b-a3b,line
+qwen,,qwen/qwen3-8b,Qwen: Qwen3 8B,qwen/qwen3-8b-04-28,2025-04-28,created,False,0.035,0.138,20261002,,,,,False,qwen3-8b,line
+qwen,,qwen/qwen3-14b,Qwen: Qwen3 14B,qwen/qwen3-14b-04-28,2025-04-28,created,False,0.07,0.24,20261201,,,,,False,qwen3-14b,line
+qwen,,qwen/qwen3-32b,Qwen: Qwen3 32B,qwen/qwen3-32b-04-28,2025-04-28,created,False,0.1,0.3,20261201,,,,,False,qwen3-32b,line
+qwen,qwen-top,qwen/qwen3-235b-a22b,Qwen: Qwen3 235B A22B,qwen/qwen3-235b-a22b-04-28,2025-04-28,created,False,0.1,0.1,20261002,qwen/qwen3-235b-a22b-thinking-2507,2025-07-25,,,False,qwen3-235b-a22b,
+deepseek,,deepseek/deepseek-prover-v2,DeepSeek: DeepSeek Prover V2,deepseek/deepseek-prover-v2,2025-04-30,created,False,0.5,2.18,20250904,,,,,False,deepseek-prover-v2,line
+google,gemini-pro,google/gemini-2.5-pro-preview,Google: Gemini 2.5 Pro Preview,google/gemini-2.5-pro-preview-06-05,2025-05-07,created,True,1.25,10.0,20261201,google/gemini-3-pro-preview,2025-11-18,,,False,gemini-2.5,
+google,gemini-pro,google/gemini-2.5-pro-preview-05-06,Google: Gemini 2.5 Pro Preview 05-06,google/gemini-2.5-pro-preview-03-25,2025-05-07,created,True,1.25,10.0,20260902,google/gemini-3-pro-preview,2025-11-18,,,False,gemini-2.5,
+mistralai,,mistralai/mistral-medium-3,Mistral: Mistral Medium 3,mistralai/mistral-medium-3,2025-05-07,created,False,0.4,2.0,20261101,,,,,False,mistral-medium-3,line
+openai,gpt-codex,openai/codex-mini,OpenAI: Codex Mini,openai/codex-mini,2025-05-16,created,False,1.5,6.0,20250904,openai/gpt-5-codex,2025-09-23,,,False,codex-mini,
+google,gemini-flash,google/gemini-2.5-flash-preview-05-20,Google: Gemini 2.5 Flash Preview 05-20,google/gemini-2.5-flash-preview-05-20,2025-05-20,created,True,0.15,0.6,20250701,google/gemini-2.5-flash-preview-09-2025,2025-09-25,,,False,gemini-2.5-flash,
+google,gemma,google/gemma-3n-e4b-it,Google: Gemma 3n 4B,google/gemma-3n-e4b-it,2025-05-20,created,False,0.02,0.04,20260803,google/gemma-2b-it,2025-05-28,,,False,gemma-3n-e4b-it,
+mistralai,,mistralai/devstral-small,Mistral: Devstral Small,mistralai/devstral-small-2505,2025-05-21,created,False,0.06,0.12,20260201,,,,,False,devstral-small,line
+mistralai,,mistralai/devstral-small-2505,Mistral: Devstral Small 2505,mistralai/devstral-small-2505,2025-05-21,created,False,0.02,0.08,20250904,,,,,False,devstral-small,line
+anthropic,claude-opus,anthropic/claude-opus-4,Anthropic: Claude Opus 4,anthropic/claude-4-opus-20250522,2025-05-22,created,False,15.0,75.0,20260902,anthropic/claude-opus-4.1,2025-08-05,,,False,claude-opus-4,
+anthropic,claude-sonnet,anthropic/claude-sonnet-4,Anthropic: Claude Sonnet 4,anthropic/claude-4-sonnet-20250522,2025-05-22,created,False,3.0,15.0,20261002,anthropic/claude-sonnet-4.5,2025-09-29,,,False,claude-sonnet-4,
+deepseek,deepseek-r1,deepseek/deepseek-r1-0528,DeepSeek: R1 0528,deepseek/deepseek-r1-0528,2025-05-28,created,False,0.5,2.15,20261201,deepseek/deepseek-r1-0528-qwen3-8b,2025-05-29,,,False,deepseek-r1,
+google,gemma,google/gemma-2b-it,Google: Gemma 1 2B,,2025-05-28,created,False,0.1,0.1,20250605,google/gemma-4-31b-it,2026-04-02,,,False,gemma-2b-it,
+deepseek,deepseek-r1,deepseek/deepseek-r1-0528-qwen3-8b,DeepSeek: Deepseek R1 0528 Qwen3 8B,deepseek/deepseek-r1-0528-qwen3-8b,2025-05-29,created,False,0.06,0.09,20250904,deepseek/deepseek-r1-distill-qwen-7b,2025-05-30,,,False,deepseek-r1-qwen3-8b,
+deepseek,deepseek-r1,deepseek/deepseek-r1-distill-qwen-7b,DeepSeek: R1 Distill Qwen 7B,deepseek/deepseek-r1-distill-qwen-7b,2025-05-30,created,False,0.1,0.2,20250812,,,,,False,deepseek-r1-distill-qwen-7b,
+mistralai,,mistralai/magistral-medium-2506,Mistral: Magistral Medium 2506,mistralai/magistral-medium-2506,2025-06-08,created,False,2.0,5.0,20250904,,,,,False,magistral-medium,line
+mistralai,,mistralai/magistral-small-2506,Mistral: Magistral Small 2506,mistralai/magistral-small-2506,2025-06-10,created,False,0.5,1.5,20250904,,,,,False,magistral-small,line
+openai,o-series,openai/o3-pro,OpenAI: o3 Pro,openai/o3-pro-2025-06-10,2025-06-10,created,False,20.0,80.0,20261201,,,,,False,o3,
+x-ai,grok,x-ai/grok-3,xAI: Grok 3,x-ai/grok-3,2025-06-10,created,False,3.0,15.0,20260201,x-ai/grok-4,2025-07-09,,,False,grok-3,
+x-ai,grok-fast,x-ai/grok-3-mini,xAI: Grok 3 Mini,x-ai/grok-3-mini,2025-06-10,created,False,0.3,0.5,20260201,,,,,False,grok-3-mini,
+moonshotai,kimi,moonshotai/kimi-dev-72b,MoonshotAI: Kimi Dev 72B,moonshotai/kimi-dev-72b,2025-06-16,created,False,0.29,1.15,20260201,moonshotai/kimi-k2,2025-07-11,,,False,kimi-dev-72b,
+google,gemini-flash,google/gemini-2.5-flash,Google: Gemini 2.5 Flash,google/gemini-2.5-flash,2025-06-17,created,False,0.3,2.5,20261101,google/gemini-2.5-flash-preview-09-2025,2025-09-25,,,False,gemini-2.5-flash,
+google,gemini-flash-lite,google/gemini-2.5-flash-lite-preview-06-17,Google: Gemini 2.5 Flash Lite Preview 06-17,google/gemini-2.5-flash-lite-preview-06-17,2025-06-17,created,True,0.1,0.4,20250904,google/gemini-2.5-flash-lite-preview-09-2025,2025-09-25,,,False,gemini-2.5-flash-lite,
+google,gemini-pro,google/gemini-2.5-pro,Google: Gemini 2.5 Pro,google/gemini-2.5-pro,2025-06-17,created,False,1.25,10.0,20261101,google/gemini-3-pro-preview,2025-11-18,,,False,gemini-2.5,
+minimax,minimax,minimax/minimax-m1,MiniMax: MiniMax M1,minimax/minimax-m1,2025-06-17,created,False,0.3,1.65,20261101,minimax/minimax-m2,2025-10-23,,,False,minimax-m1,
+mistralai,,mistralai/mistral-small-3.2-24b-instruct,Mistral: Mistral Small 3.2 24B,mistralai/mistral-small-3.2-24b-instruct-2506,2025-06-20,created,False,0.05,0.1,20261201,,,,,True,mistral-small-3.2-24b-instruct,line
+x-ai,grok,x-ai/grok-4,xAI: Grok 4,x-ai/grok-4-07-09,2025-07-09,created,False,3.0,15.0,20260201,x-ai/grok-4.20,2026-03-31,,,False,grok-4,
+mistralai,,mistralai/devstral-medium,Mistral: Devstral Medium,mistralai/devstral-medium-2507,2025-07-10,created,False,0.4,2.0,20260201,,,,,False,devstral-medium,line
+moonshotai,kimi,moonshotai/kimi-k2,MoonshotAI: Kimi K2,moonshotai/kimi-k2,2025-07-11,created,False,0.14,2.49,20261101,moonshotai/kimi-k2-thinking,2025-11-06,,,False,kimi-k2,
+qwen,qwen-top,qwen/qwen3-235b-a22b-2507,Qwen: Qwen3 235B A22B Instruct 2507,qwen/qwen3-235b-a22b-07-25,2025-07-21,created,False,0.078,0.312,20261201,qwen/qwen3-235b-a22b-thinking-2507,2025-07-25,,,False,qwen3-235b-a22b,
+google,gemini-flash-lite,google/gemini-2.5-flash-lite,Google: Gemini 2.5 Flash Lite,google/gemini-2.5-flash-lite,2025-07-22,created,False,0.1,0.4,20261201,google/gemini-2.5-flash-lite-preview-09-2025,2025-09-25,,,False,gemini-2.5-flash-lite,
+qwen,qwen-coder,qwen/qwen3-coder,Qwen: Qwen3 Coder ,qwen/qwen3-coder-480b-a35b-07-25,2025-07-23,created,False,0.2,0.8,20261201,qwen/qwen3-coder-flash,2025-09-17,,,False,qwen3-coder,
+qwen,qwen-coder,qwen/qwen3-coder:exacto,Qwen: Qwen3 Coder 480B A35B (exacto),qwen/qwen3-coder-480b-a35b-07-25,2025-07-23,created,False,0.22,1.8,20260201,qwen/qwen3-coder-flash,2025-09-17,,,True,qwen3-coder:exacto,
+z-ai,glm,z-ai/glm-4-32b,Z.AI: GLM 4 32B ,z-ai/glm-4-32b-0414,2025-07-24,created,False,0.1,0.1,20260606,z-ai/glm-4.5,2025-07-25,,,False,glm-4-32b,
+qwen,qwen-top,qwen/qwen3-235b-a22b-thinking-2507,Qwen: Qwen3 235B A22B Thinking 2507,qwen/qwen3-235b-a22b-thinking-2507,2025-07-25,created,False,0.078,0.312,20261101,qwen/qwen-plus-2025-07-28,2025-09-08,,,False,qwen3-235b-a22b-thinking,
+z-ai,glm,z-ai/glm-4.5,Z.AI: GLM 4.5,z-ai/glm-4.5,2025-07-25,created,False,0.1999,0.8001,20261201,z-ai/glm-4.5v,2025-08-11,,,False,glm-4.5,
+z-ai,glm-small,z-ai/glm-4.5-air,Z.AI: GLM 4.5 Air,z-ai/glm-4.5-air,2025-07-25,created,False,0.2,1.1,20261201,z-ai/glm-4.7-flash,2026-01-19,,,False,glm-4.5-air,
+qwen,,qwen/qwen3-30b-a3b-instruct-2507,Qwen: Qwen3 30B A3B Instruct 2507,qwen/qwen3-30b-a3b-instruct-2507,2025-07-29,created,False,0.2,0.8,20261201,,,,,False,qwen3-30b-a3b-instruct,line
+qwen,qwen-coder,qwen/qwen3-coder-30b-a3b-instruct,Qwen: Qwen3 Coder 30B A3B Instruct,qwen/qwen3-coder-30b-a3b-instruct,2025-07-31,created,False,0.0518,0.2074,20261201,qwen/qwen3-coder-flash,2025-09-17,,,True,qwen3-coder-30b-a3b-instruct,
+mistralai,,mistralai/codestral-2508,Mistral: Codestral 2508,mistralai/codestral-2508,2025-08-01,created,False,0.3,0.9,20261201,,,,,False,codestral,line
+anthropic,claude-opus,anthropic/claude-opus-4.1,Anthropic: Claude Opus 4.1,anthropic/claude-4.1-opus-20250805,2025-08-05,created,False,15.0,75.0,20261201,anthropic/claude-opus-4.5,2025-11-24,,,False,claude-opus-4.1,
+openai,gpt-oss,openai/gpt-oss-120b,OpenAI: gpt-oss-120b,openai/gpt-oss-120b,2025-08-05,created,False,0.0726,0.2904,20261201,,,,,False,gpt-oss-120b,
+openai,gpt-oss,openai/gpt-oss-20b,OpenAI: gpt-oss-20b,openai/gpt-oss-20b,2025-08-05,created,False,0.04,0.16,20261201,,,,,False,gpt-oss-20b,
+openai,gpt-oss,openai/gpt-oss-120b:exacto,OpenAI: gpt-oss-120b (exacto),openai/gpt-oss-120b,2025-08-05,created,False,0.039,0.19,20260201,,,,,True,gpt-oss-120b:exacto,
+openai,gpt-flagship,openai/gpt-5-chat,OpenAI: GPT-5 Chat,openai/gpt-5-chat-2025-08-07,2025-08-07,created,False,1.25,10.0,20260717,openai/gpt-5.1,2025-11-13,,,False,gpt-5,
+openai,gpt-flagship,openai/gpt-5,OpenAI: GPT-5,openai/gpt-5-2025-08-07,2025-08-07,created,False,1.25,10.0,20261201,openai/gpt-5.1,2025-11-13,,,False,gpt-5,
+openai,gpt-mini,openai/gpt-5-mini,OpenAI: GPT-5 Mini,openai/gpt-5-mini-2025-08-07,2025-08-07,created,False,0.25,2.0,20261201,openai/gpt-5.4-mini,2026-03-17,,,False,gpt-5-mini,
+openai,gpt-nano,openai/gpt-5-nano,OpenAI: GPT-5 Nano,openai/gpt-5-nano-2025-08-07,2025-08-07,created,False,0.05,0.4,20261201,openai/gpt-5.4-nano,2026-03-17,,,False,gpt-5-nano,
+z-ai,glm,z-ai/glm-4.5v,Z.AI: GLM 4.5V,z-ai/glm-4.5v,2025-08-11,created,False,0.6,1.8,20261201,z-ai/glm-4.6,2025-09-30,,,False,glm-4.5v,
+mistralai,,mistralai/mistral-medium-3.1,Mistral: Mistral Medium 3.1,mistralai/mistral-medium-3.1,2025-08-13,created,False,0.4,2.0,20261101,,,,,False,mistral-medium-3.1,line
+deepseek,deepseek-v,deepseek/deepseek-v3.1-base,DeepSeek: DeepSeek V3.1 Base,deepseek/deepseek-v3.1-base,2025-08-20,created,False,0.2,0.8,20250904,deepseek/deepseek-chat-v3.1,2025-08-21,,,True,deepseek-v3.1-base,
+deepseek,deepseek-v,deepseek/deepseek-chat-v3.1,DeepSeek: DeepSeek V3.1,deepseek/deepseek-chat-v3.1,2025-08-21,created,False,0.2,0.8,20261201,deepseek/deepseek-v3.1-terminus,2025-09-22,,,False,deepseek-v3.1,
+x-ai,grok-code,x-ai/grok-code-fast-1,xAI: Grok Code Fast 1,x-ai/grok-code-fast-1,2025-08-26,created,False,0.2,1.5,20260201,,,,,True,grok-code-fast-1,
+qwen,,qwen/qwen3-30b-a3b-thinking-2507,Qwen: Qwen3 30B A3B Thinking 2507,qwen/qwen3-30b-a3b-thinking-2507,2025-08-28,created,False,0.0713,0.2852,20261002,,,,,False,qwen3-30b-a3b-thinking,line
+moonshotai,kimi,moonshotai/kimi-k2-0905,MoonshotAI: Kimi K2 0905,moonshotai/kimi-k2-0905,2025-09-04,created,False,0.39,1.9,20261201,moonshotai/kimi-k2-thinking,2025-11-06,,,False,kimi-k2,
+moonshotai,kimi,moonshotai/kimi-k2-0905:exacto,MoonshotAI: Kimi K2 0905 (exacto),moonshotai/kimi-k2-0905,2025-09-04,created,False,0.6,2.5,20260201,moonshotai/kimi-k2-thinking,2025-11-06,,,True,kimi-k2-0905:exacto,
+qwen,qwen-top,qwen/qwen-plus-2025-07-28,Qwen: Qwen Plus 0728,qwen/qwen-plus-2025-07-28,2025-09-08,created,False,0.4,1.2,20261002,qwen/qwen3-max,2025-09-23,,,False,qwen-plus,
+qwen,,qwen/qwen3-next-80b-a3b-thinking,Qwen: Qwen3 Next 80B A3B Thinking,qwen/qwen3-next-80b-a3b-thinking-2509,2025-09-11,created,False,0.15,1.2,20261002,,,,,False,qwen3-next-80b-a3b-thinking,line
+qwen,,qwen/qwen3-next-80b-a3b-instruct,Qwen: Qwen3 Next 80B A3B Instruct,qwen/qwen3-next-80b-a3b-instruct-2509,2025-09-11,created,False,0.09,1.1,20261201,,,,,True,qwen3-next-80b-a3b-instruct,line
+qwen,qwen-coder,qwen/qwen3-coder-flash,Qwen: Qwen3 Coder Flash,qwen/qwen3-coder-flash,2025-09-17,created,False,0.3,1.5,20261201,qwen/qwen3-coder-plus,2025-09-23,,,False,qwen3-coder-flash,
+x-ai,grok-fast,x-ai/grok-4-fast,xAI: Grok 4 Fast,x-ai/grok-4-fast,2025-09-19,created,False,0.2,0.5,20260201,,,,,True,grok-4-fast,
+deepseek,deepseek-v,deepseek/deepseek-v3.1-terminus:exacto,DeepSeek: DeepSeek V3.1 Terminus (exacto),deepseek/deepseek-v3.1-terminus,2025-09-22,created,False,0.21,0.79,20260201,deepseek/deepseek-v3.2-exp,2025-09-29,,,True,deepseek-v3.1-terminus:exacto,
+deepseek,deepseek-v,deepseek/deepseek-v3.1-terminus,DeepSeek: DeepSeek V3.1 Terminus,deepseek/deepseek-v3.1-terminus,2025-09-22,created,False,0.21,0.79,20261201,deepseek/deepseek-v3.2-exp,2025-09-29,,,False,deepseek-v3.1-terminus,
+openai,gpt-codex,openai/gpt-5-codex,OpenAI: GPT-5 Codex,openai/gpt-5-codex,2025-09-23,created,False,1.25,10.0,20260717,openai/gpt-5.1-codex,2025-11-13,,,False,gpt-5-codex,
+qwen,qwen-coder,qwen/qwen3-coder-plus,Qwen: Qwen3 Coder Plus,qwen/qwen3-coder-plus,2025-09-23,created,False,1.0,5.0,20261002,qwen/qwen3-coder-next,2026-02-04,,,False,qwen3-coder-plus,
+qwen,qwen-top,qwen/qwen3-max,Qwen: Qwen3 Max,qwen/qwen3-max,2025-09-23,created,False,1.2,6.0,20261002,qwen/qwen3-max-thinking,2026-02-09,,,False,qwen3-max,
+google,gemini-flash,google/gemini-2.5-flash-preview-09-2025,Google: Gemini 2.5 Flash Preview 09-2025,google/gemini-2.5-flash-preview-09-2025,2025-09-25,created,True,0.3,2.5,20260201,google/gemini-3-flash-preview,2025-12-17,,,False,gemini-2.5-flash-09,
+google,gemini-flash-lite,google/gemini-2.5-flash-lite-preview-09-2025,Google: Gemini 2.5 Flash Lite Preview 09-2025,google/gemini-2.5-flash-lite-preview-09-2025,2025-09-25,created,True,0.1,0.4,20260606,google/gemini-3.1-flash-lite-preview,2026-03-03,,,False,gemini-2.5-flash-lite-09,
+anthropic,claude-sonnet,anthropic/claude-sonnet-4.5,Anthropic: Claude Sonnet 4.5,anthropic/claude-4.5-sonnet-20250929,2025-09-29,created,False,3.0,15.0,20261201,anthropic/claude-sonnet-4.6,2026-02-17,,,False,claude-sonnet-4.5,
+deepseek,deepseek-v,deepseek/deepseek-v3.2-exp,DeepSeek: DeepSeek V3.2 Exp,deepseek/deepseek-v3.2-exp,2025-09-29,created,True,0.21,0.32,20261201,deepseek/deepseek-v4-pro,2026-04-24,,,False,deepseek-v3.2,
+z-ai,glm,z-ai/glm-4.6,Z.AI: GLM 4.6,z-ai/glm-4.6,2025-09-30,created,False,0.35,1.5,20261201,z-ai/glm-4.6v,2025-12-08,,,False,glm-4.6,
+z-ai,glm,z-ai/glm-4.6:exacto,Z.AI: GLM 4.6 (exacto),z-ai/glm-4.6,2025-09-30,created,False,0.44,1.76,20260201,z-ai/glm-4.6v,2025-12-08,,,True,glm-4.6:exacto,
+openai,gpt-flagship,openai/gpt-5-pro,OpenAI: GPT-5 Pro,openai/gpt-5-pro-2025-10-06,2025-10-06,created,False,15.0,120.0,20261201,openai/gpt-5.1,2025-11-13,,,False,gpt-5,
+anthropic,claude-haiku,anthropic/claude-haiku-4.5,Anthropic: Claude Haiku 4.5,anthropic/claude-4.5-haiku-20251001,2025-10-15,created,False,1.0,5.0,20261201,anthropic/claude-haiku-5.5,2026-10-07,,,False,claude-haiku-4.5,
+minimax,minimax,minimax/minimax-m2,MiniMax: MiniMax M2,minimax/minimax-m2,2025-10-23,created,False,0.2,1.0,20261101,minimax/minimax-m2.1,2025-12-23,,,False,minimax-m2,
+mistralai,,mistralai/voxtral-small-24b-2507,Mistral: Voxtral Small 24B 2507,mistralai/voxtral-small-24b-2507,2025-10-30,created,False,0.1,0.3,20261201,,,,,False,voxtral-small-24b,line
+amazon,,amazon/nova-premier-v1,Amazon: Nova Premier 1.0,amazon/nova-premier-v1,2025-10-31,created,False,2.5,12.5,20261201,,,,,False,nova-premier-v1,line
+moonshotai,kimi,moonshotai/kimi-k2-thinking,MoonshotAI: Kimi K2 Thinking,moonshotai/kimi-k2-thinking-20251106,2025-11-06,created,False,0.4,1.75,20261101,moonshotai/kimi-k2.5,2026-01-27,,,False,kimi-k2-thinking,
+openai,gpt-codex,openai/gpt-5.1-codex,OpenAI: GPT-5.1-Codex,openai/gpt-5.1-codex-20251113,2025-11-13,created,False,1.25,10.0,20261201,openai/gpt-5.1-codex-max,2025-12-04,,,False,gpt-5.1-codex,
+openai,gpt-codex,openai/gpt-5.1-codex-mini,OpenAI: GPT-5.1-Codex-Mini,openai/gpt-5.1-codex-mini-20251113,2025-11-13,created,False,0.25,2.0,20261201,openai/gpt-5.1-codex-max,2025-12-04,,,False,gpt-5.1-codex-mini,
+openai,gpt-flagship,openai/gpt-5.1,OpenAI: GPT-5.1,openai/gpt-5.1-20251113,2025-11-13,created,False,1.25,10.0,20261201,openai/gpt-5.2-chat,2025-12-10,,,False,gpt-5.1,
+openai,gpt-flagship,openai/gpt-5.1-chat,OpenAI: GPT-5.1 Chat,openai/gpt-5.1-chat-20251113,2025-11-13,created,False,1.25,10.0,20260717,openai/gpt-5.2-chat,2025-12-10,,,False,gpt-5.1,
+google,gemini-pro,google/gemini-3-pro-preview,Google: Gemini 3 Pro Preview,google/gemini-3-pro-preview-20251117,2025-11-18,created,True,2.0,12.0,20260201,google/gemini-3.1-pro-preview,2026-02-19,,,False,gemini-3,
+x-ai,grok-fast,x-ai/grok-4.1-fast,xAI: Grok 4.1 Fast,x-ai/grok-4.1-fast,2025-11-19,created,False,0.2,0.5,20260201,,,,,True,grok-4.1-fast,
+anthropic,claude-opus,anthropic/claude-opus-4.5,Anthropic: Claude Opus 4.5,anthropic/claude-4.5-opus-20251124,2025-11-24,created,False,5.0,25.0,20261201,anthropic/claude-opus-4.6,2026-02-04,,,False,claude-opus-4.5,
+deepseek,deepseek-v,deepseek/deepseek-v3.2-speciale,DeepSeek: DeepSeek V3.2 Speciale,deepseek/deepseek-v3.2-speciale-20251201,2025-12-01,created,False,0.27,0.41,20260201,deepseek/deepseek-v4-pro,2026-04-24,,,True,deepseek-v3.2-speciale,
+deepseek,deepseek-v,deepseek/deepseek-v3.2,DeepSeek: DeepSeek V3.2,deepseek/deepseek-v3.2-20251201,2025-12-01,created,False,0.25,0.38,20261201,deepseek/deepseek-v4-pro,2026-04-24,,,False,deepseek-v3.2,
+mistralai,,mistralai/mistral-large-2512,Mistral: Mistral Large 3 2512,mistralai/mistral-large-2512,2025-12-01,created,False,0.5,1.5,20261201,,,,,False,mistral-large,line
+amazon,,amazon/nova-2-lite-v1,Amazon: Nova 2 Lite,amazon/nova-2-lite-v1,2025-12-02,created,False,0.3,2.5,20261201,,,,,False,nova-2-lite-v1,line
+mistralai,,mistralai/ministral-14b-2512,Mistral: Ministral 3 14B 2512,mistralai/ministral-14b-2512,2025-12-02,created,False,0.2,0.2,20261201,,,,,False,ministral-14b,line
+mistralai,,mistralai/ministral-8b-2512,Mistral: Ministral 3 8B 2512,mistralai/ministral-8b-2512,2025-12-02,created,False,0.15,0.15,20261201,,,,,False,ministral-8b,line
+mistralai,,mistralai/ministral-3b-2512,Mistral: Ministral 3 3B 2512,mistralai/ministral-3b-2512,2025-12-02,created,False,0.1,0.1,20261201,,,,,False,ministral-3b,line
+openai,gpt-codex,openai/gpt-5.1-codex-max,OpenAI: GPT-5.1-Codex-Max,openai/gpt-5.1-codex-max-20251204,2025-12-04,created,False,1.25,10.0,20261201,openai/gpt-5.2-codex,2026-01-14,,,False,gpt-5.1-codex-max,
+z-ai,glm,z-ai/glm-4.6v,Z.AI: GLM 4.6V,z-ai/glm-4.6-20251208,2025-12-08,created,False,0.3,0.9,20261201,z-ai/glm-4.7,2025-12-22,,,False,glm-4.6v,
+mistralai,,mistralai/devstral-2512,Mistral: Devstral 2 2512,mistralai/devstral-2512,2025-12-09,created,False,0.05,0.22,20261201,,,,,False,devstral,line
+openai,gpt-flagship,openai/gpt-5.2-chat,OpenAI: GPT-5.2 Chat,openai/gpt-5.2-chat-20251211,2025-12-10,created,False,1.75,14.0,20261201,openai/gpt-5.3-chat,2026-03-03,,,False,gpt-5.2,
+openai,gpt-flagship,openai/gpt-5.2-pro,OpenAI: GPT-5.2 Pro,openai/gpt-5.2-pro-20251211,2025-12-10,created,False,21.0,168.0,20261201,openai/gpt-5.3-chat,2026-03-03,,,False,gpt-5.2,
+openai,gpt-flagship,openai/gpt-5.2,OpenAI: GPT-5.2,openai/gpt-5.2-20251211,2025-12-10,created,False,1.75,14.0,20261201,openai/gpt-5.3-chat,2026-03-03,,,False,gpt-5.2,
+xiaomi,,xiaomi/mimo-v2-flash,Xiaomi: MiMo-V2-Flash,xiaomi/mimo-v2-flash-20251210,2025-12-14,created,False,0.09,0.29,20260606,,,,,False,mimo-v2-flash,line
+mistralai,,mistralai/mistral-small-creative,Mistral: Mistral Small Creative,mistralai/mistral-small-creative-20251216,2025-12-16,created,False,0.1,0.3,20260201,,,,,False,mistral-small-creative,line
+google,gemini-flash,google/gemini-3-flash-preview,Google: Gemini 3 Flash Preview,google/gemini-3-flash-preview-20251217,2025-12-17,created,True,0.5,3.0,20261201,google/gemini-3.5-flash,2026-05-19,,,False,gemini-3-flash,
+z-ai,glm,z-ai/glm-4.7,Z.AI: GLM 4.7,z-ai/glm-4.7-20251222,2025-12-22,created,False,0.4,1.5,20261201,z-ai/glm-5,2026-02-11,,,False,glm-4.7,
+minimax,minimax,minimax/minimax-m2.1,MiniMax: MiniMax M2.1,minimax/minimax-m2.1,2025-12-23,created,False,0.27,1.1,20261101,minimax/minimax-m2-her,2026-01-23,,,False,minimax-m2.1,
+openai,gpt-codex,openai/gpt-5.2-codex,OpenAI: GPT-5.2-Codex,openai/gpt-5.2-codex-20260114,2026-01-14,created,False,1.75,14.0,20261201,openai/gpt-5.3-codex,2026-02-24,,,False,gpt-5.2-codex,
+z-ai,glm-small,z-ai/glm-4.7-flash,Z.AI: GLM 4.7 Flash,z-ai/glm-4.7-flash-20260119,2026-01-19,created,False,0.07,0.4,20261201,z-ai/glm-5.3-flash,2026-08-26,,,False,glm-4.7-flash,
+minimax,minimax,minimax/minimax-m2-her,MiniMax: MiniMax M2-her,minimax/minimax-m2-her-20260123,2026-01-23,created,False,0.3,1.2,20261101,minimax/minimax-m2.5,2026-02-12,,,False,minimax-m2-her,
+moonshotai,kimi,moonshotai/kimi-k2.5,MoonshotAI: Kimi K2.5,moonshotai/kimi-k2.5-0127,2026-01-27,created,False,0.5,2.8,20261201,moonshotai/kimi-k2.6,2026-04-20,,,False,kimi-k2.5,
+stepfun,,stepfun/step-3.5-flash,StepFun: Step 3.5 Flash,stepfun/step-3.5-flash,2026-01-29,created,False,0.09,0.3,20261101,,,,,False,step-3.5-flash,line
+anthropic,claude-opus,anthropic/claude-opus-4.6,Anthropic: Claude Opus 4.6,anthropic/claude-4.6-opus-20260205,2026-02-04,created,False,5.0,25.0,20261201,anthropic/claude-opus-4.7,2026-04-16,,,False,claude-opus-4.6,
+qwen,qwen-coder,qwen/qwen3-coder-next,Qwen: Qwen3 Coder Next,qwen/qwen3-coder-next-2025-02-03,2026-02-04,created,False,0.11,0.8,20261201,,,,,False,qwen3-coder-next,
+qwen,qwen-top,qwen/qwen3-max-thinking,Qwen: Qwen3 Max Thinking,qwen/qwen3-max-thinking-20260123,2026-02-09,created,False,0.78,3.9,20261002,qwen/qwen3.5-plus-02-15,2026-02-16,,,False,qwen3-max-thinking,
+z-ai,glm,z-ai/glm-5,Z.ai: GLM 5,z-ai/glm-5-20260211,2026-02-11,created,False,0.6,1.92,20261201,z-ai/glm-5-turbo,2026-03-15,,,False,glm-5,
+minimax,minimax,minimax/minimax-m2.5,MiniMax: MiniMax M2.5,minimax/minimax-m2.5-20260211,2026-02-12,created,False,0.15,1.15,20261201,minimax/minimax-m2.7,2026-03-18,,,False,minimax-m2.5,
+qwen,qwen-top,qwen/qwen3.5-plus-02-15,Qwen: Qwen3.5 Plus 2026-02-15,qwen/qwen3.5-plus-20260216,2026-02-16,created,False,0.26,1.56,20261201,qwen/qwen3.6-plus,2026-04-02,,,False,qwen3.5-plus,
+qwen,qwen-top,qwen/qwen3.5-397b-a17b,Qwen: Qwen3.5 397B A17B,qwen/qwen3.5-397b-a17b-20260216,2026-02-16,created,False,0.39,2.34,20261201,qwen/qwen3.6-plus,2026-04-02,,,False,qwen3.5-397b-a17b,
+anthropic,claude-sonnet,anthropic/claude-sonnet-4.6,Anthropic: Claude Sonnet 4.6,anthropic/claude-4.6-sonnet-20260217,2026-02-17,created,False,3.0,15.0,20261201,anthropic/claude-sonnet-5,2026-06-30,,,False,claude-sonnet-4.6,
+google,gemini-pro,google/gemini-3.1-pro-preview,Google: Gemini 3.1 Pro Preview,google/gemini-3.1-pro-preview-20260219,2026-02-19,created,True,2.0,12.0,20261201,,,,,False,gemini-3.1,
+openai,gpt-codex,openai/gpt-5.3-codex,OpenAI: GPT-5.3-Codex,openai/gpt-5.3-codex-20260224,2026-02-24,created,False,1.75,14.0,20261201,,,,,False,gpt-5.3-codex,
+google,gemini-pro,google/gemini-3.1-pro-preview-customtools,Google: Gemini 3.1 Pro Preview Custom Tools,google/gemini-3.1-pro-preview-customtools-20260219,2026-02-25,created,True,2.0,12.0,20261201,,,,,True,gemini-3.1-customtools,
+qwen,,qwen/qwen3.5-35b-a3b,Qwen: Qwen3.5-35B-A3B,qwen/qwen3.5-35b-a3b-20260224,2026-02-25,created,False,0.14,1.0,20261201,,,,,False,qwen3.5-35b-a3b,line
+qwen,,qwen/qwen3.5-27b,Qwen: Qwen3.5-27B,qwen/qwen3.5-27b-20260224,2026-02-25,created,False,0.195,1.56,20261201,,,,,False,qwen3.5-27b,line
+qwen,,qwen/qwen3.5-122b-a10b,Qwen: Qwen3.5-122B-A10B,qwen/qwen3.5-122b-a10b-20260224,2026-02-25,created,False,0.26,2.08,20261201,,,,,False,qwen3.5-122b-a10b,line
+qwen,,qwen/qwen3.5-flash-02-23,Qwen: Qwen3.5-Flash,qwen/qwen3.5-flash-20260224,2026-02-25,created,False,0.065,0.26,20261201,,,,,False,qwen3.5-flash,line
+google,gemini-flash-lite,google/gemini-3.1-flash-lite-preview,Google: Gemini 3.1 Flash Lite Preview,google/gemini-3.1-flash-lite-preview-20260303,2026-03-03,created,True,0.25,1.5,20261201,google/gemini-3.5-flash-lite,2026-07-21,,,False,gemini-3.1-flash-lite,
+openai,gpt-flagship,openai/gpt-5.3-chat,OpenAI: GPT-5.3 Chat,openai/gpt-5.3-chat-20260303,2026-03-03,created,False,1.75,14.0,20260803,openai/gpt-5.4-pro,2026-03-05,,,False,gpt-5.3,
+openai,gpt-flagship,openai/gpt-5.4-pro,OpenAI: GPT-5.4 Pro,openai/gpt-5.4-pro-20260305,2026-03-05,created,False,30.0,180.0,20261201,openai/gpt-5.5-pro,2026-04-24,,,False,gpt-5.4,
+openai,gpt-flagship,openai/gpt-5.4,OpenAI: GPT-5.4,openai/gpt-5.4-20260305,2026-03-05,created,False,2.5,15.0,20261201,openai/gpt-5.5-pro,2026-04-24,,,False,gpt-5.4,
+qwen,,qwen/qwen3.5-9b,Qwen: Qwen3.5-9B,qwen/qwen3.5-9b-20260310,2026-03-10,created,False,0.04,0.15,20261201,,,,,False,qwen3.5-9b,line
+z-ai,glm,z-ai/glm-5-turbo,Z.ai: GLM 5 Turbo,z-ai/glm-5-turbo-20260315,2026-03-15,created,False,1.2,4.0,20261201,z-ai/glm-5v-turbo,2026-04-01,,,False,glm-5-turbo,
+mistralai,,mistralai/mistral-small-2603,Mistral: Mistral Small 4,mistralai/mistral-small-2603,2026-03-16,created,False,0.15,0.6,20261201,,,,,False,mistral-small,line
+openai,gpt-mini,openai/gpt-5.4-mini,OpenAI: GPT-5.4 Mini,openai/gpt-5.4-mini-20260317,2026-03-17,created,False,0.75,4.5,20261201,,,,,False,gpt-5.4-mini,
+openai,gpt-nano,openai/gpt-5.4-nano,OpenAI: GPT-5.4 Nano,openai/gpt-5.4-nano-20260317,2026-03-17,created,False,0.2,1.25,20261201,,,,,False,gpt-5.4-nano,
+minimax,minimax,minimax/minimax-m2.7,MiniMax: MiniMax M2.7,minimax/minimax-m2.7-20260318,2026-03-18,created,False,0.279,1.2,20261201,minimax/minimax-m3,2026-05-31,,,False,minimax-m2.7,
+google,,google/lyria-3-pro-preview,Google: Lyria 3 Pro Preview,google/lyria-3-pro-preview-20260330,2026-03-30,created,True,0.0,0.0,20261201,,,,,True,lyria-3,line
+google,,google/lyria-3-clip-preview,Google: Lyria 3 Clip Preview,google/lyria-3-clip-preview-20260330,2026-03-30,created,True,0.0,0.0,20261201,,,,,True,lyria-3-clip,line
+x-ai,grok,x-ai/grok-4.20-multi-agent,xAI: Grok 4.20 Multi-Agent,x-ai/grok-4.20-multi-agent-20260309,2026-03-31,created,False,2.0,6.0,20261201,x-ai/grok-4.3,2026-04-30,,,True,grok-4.20-multi-agent,
+x-ai,grok,x-ai/grok-4.20,xAI: Grok 4.20,x-ai/grok-4.20-20260309,2026-03-31,created,False,1.25,2.5,20261201,x-ai/grok-4.3,2026-04-30,,,False,grok-4.20,
+z-ai,glm,z-ai/glm-5v-turbo,Z.ai: GLM 5V Turbo,z-ai/glm-5v-turbo-20260401,2026-04-01,created,False,1.2,4.0,20261201,z-ai/glm-5.1,2026-04-07,,,False,glm-5v-turbo,
+google,gemma,google/gemma-4-31b-it,Google: Gemma 4 31B,google/gemma-4-31b-it-20260402,2026-04-02,created,False,0.12,0.36,20261201,google/gemma-4-26b-a4b-it,2026-04-03,,,False,gemma-4-31b-it,
+qwen,qwen-top,qwen/qwen3.6-plus,Qwen: Qwen3.6 Plus,qwen/qwen3.6-plus-04-02,2026-04-02,created,False,0.325,1.95,20261201,qwen/qwen3.5-plus-20260420,2026-04-27,,,False,qwen3.6-plus,
+google,gemma,google/gemma-4-26b-a4b-it,Google: Gemma 4 26B A4B ,google/gemma-4-26b-a4b-it-20260403,2026-04-03,created,False,0.06,0.33,20261201,,,,,False,gemma-4-26b-a4b-it,
+anthropic,claude-opus,anthropic/claude-opus-4.6-fast,Anthropic: Claude Opus 4.6 (Fast),anthropic/claude-4.6-opus-fast-20260407,2026-04-07,created,False,30.0,150.0,20260606,anthropic/claude-opus-4.7,2026-04-16,,,True,claude-opus-4.6-fast,
+z-ai,glm,z-ai/glm-5.1,Z.ai: GLM 5.1,z-ai/glm-5.1-20260406,2026-04-07,created,False,0.98,3.08,20261201,z-ai/glm-5.2,2026-06-16,,,False,glm-5.1,
+anthropic,claude-opus,anthropic/claude-opus-4.7,Anthropic: Claude Opus 4.7,anthropic/claude-4.7-opus-20260416,2026-04-16,created,False,5.0,25.0,20261201,anthropic/claude-opus-4.8,2026-05-27,,,False,claude-opus-4.7,
+moonshotai,kimi,moonshotai/kimi-k2.6,MoonshotAI: Kimi K2.6,moonshotai/kimi-k2.6-20260420,2026-04-20,created,False,0.684,3.42,20261201,moonshotai/kimi-k2.7-code,2026-06-12,,,False,kimi-k2.6,
+xiaomi,,xiaomi/mimo-v2.5-pro,Xiaomi: MiMo-V2.5-Pro,xiaomi/mimo-v2.5-pro-20260422,2026-04-22,created,False,0.435,0.87,20261101,,,,,False,mimo-v2.5,line
+xiaomi,,xiaomi/mimo-v2.5,Xiaomi: MiMo-V2.5,xiaomi/mimo-v2.5-20260422,2026-04-22,created,False,0.14,0.28,20261101,,,,,False,mimo-v2.5,line
+deepseek,deepseek-flash,deepseek/deepseek-v4-flash,DeepSeek: DeepSeek V4 Flash,deepseek/deepseek-v4-flash-20260423,2026-04-24,created,False,0.0983,0.1966,20261201,deepseek/deepseek-v4.1-flash,2026-09-10,,,False,deepseek-v4-flash,
+deepseek,deepseek-v,deepseek/deepseek-v4-pro,DeepSeek: DeepSeek V4 Pro,deepseek/deepseek-v4-pro-20260423,2026-04-24,created,False,0.435,0.87,20261201,,,,,False,deepseek-v4,
+openai,gpt-flagship,openai/gpt-5.5-pro,OpenAI: GPT-5.5 Pro,openai/gpt-5.5-pro-20260423,2026-04-24,created,False,30.0,180.0,20261201,openai/gpt-5.6-luna-pro,2026-07-09,,,False,gpt-5.5,
+openai,gpt-flagship,openai/gpt-5.5,OpenAI: GPT-5.5,openai/gpt-5.5-20260423,2026-04-24,created,False,5.0,30.0,20261201,openai/gpt-5.6-luna-pro,2026-07-09,,,False,gpt-5.5,
+qwen,,qwen/qwen3.6-flash,Qwen: Qwen3.6 Flash,qwen/qwen3.6-flash,2026-04-27,created,False,0.1875,1.125,20261201,,,,,False,qwen3.6-flash,line
+qwen,,qwen/qwen3.6-35b-a3b,Qwen: Qwen3.6 35B A3B,qwen/qwen3.6-35b-a3b-20260415,2026-04-27,created,False,0.14,1.0,20261201,,,,,False,qwen3.6-35b-a3b,line
+qwen,,qwen/qwen3.6-27b,Qwen: Qwen3.6 27B,qwen/qwen3.6-27b-20260422,2026-04-27,created,False,0.29,3.2,20261201,,,,,False,qwen3.6-27b,line
+qwen,qwen-top,qwen/qwen3.5-plus-20260420,Qwen: Qwen3.5 Plus 2026-04-20,qwen/qwen3.5-plus-20260420,2026-04-27,created,False,0.3,1.8,20261201,qwen/qwen3.7-max,2026-05-21,,,False,qwen3.5-plus,
+qwen,qwen-top,qwen/qwen3.6-max-preview,Qwen: Qwen3.6 Max Preview,qwen/qwen3.6-max-preview-20260420,2026-04-27,created,True,1.04,6.24,20261002,qwen/qwen3.7-max,2026-05-21,,,False,qwen3.6-max,
+mistralai,,mistralai/mistral-medium-3-5,Mistral: Mistral Medium 3.5,mistralai/mistral-medium-3.5-20260430,2026-04-30,created,False,1.5,7.5,20261201,,,,,False,mistral-medium-3-5,line
+x-ai,grok,x-ai/grok-4.3,xAI: Grok 4.3,x-ai/grok-4.3-20260430,2026-04-30,created,False,1.25,2.5,20261201,x-ai/grok-build-0.1,2026-05-20,,,False,grok-4.3,
+openai,,openai/gpt-chat-latest,OpenAI: GPT Chat Latest,openai/gpt-chat-latest-20260505,2026-05-05,created,False,5.0,30.0,20261201,,,,,True,gpt,line
+google,gemini-flash-lite,google/gemini-3.1-flash-lite,Google: Gemini 3.1 Flash Lite,google/gemini-3.1-flash-lite-20260507,2026-05-07,created,False,0.25,1.5,20261201,google/gemini-3.5-flash-lite,2026-07-21,,,False,gemini-3.1-flash-lite,
+anthropic,claude-opus,anthropic/claude-opus-4.7-fast,Anthropic: Claude Opus 4.7 (Fast),anthropic/claude-4.7-opus-fast-20260512,2026-05-12,created,False,30.0,150.0,20260803,anthropic/claude-opus-4.8,2026-05-27,,,True,claude-opus-4.7-fast,
+google,gemini-flash,google/gemini-3.5-flash,Google: Gemini 3.5 Flash,google/gemini-3.5-flash-20260519,2026-05-19,created,False,1.5,9.0,20261201,google/gemini-3.6-flash,2026-07-21,,,False,gemini-3.5-flash,
+x-ai,grok,x-ai/grok-build-0.1,xAI: Grok Build 0.1,x-ai/grok-build-0.1-20260520,2026-05-20,created,False,1.0,2.0,20261101,x-ai/grok-4.5,2026-07-08,,,False,grok-build-0.1,
+qwen,qwen-top,qwen/qwen3.7-max,Qwen: Qwen3.7 Max,qwen/qwen3.7-max-20260520,2026-05-21,created,False,1.25,3.75,20261201,qwen/qwen3.7-plus,2026-06-03,,,False,qwen3.7-max,
+anthropic,claude-opus,anthropic/claude-opus-4.8-fast,Anthropic: Claude Opus 4.8 (Fast),anthropic/claude-4.8-opus-fast-20260528,2026-05-27,created,False,10.0,50.0,20260803,anthropic/claude-opus-5,2026-07-24,,,True,claude-opus-4.8-fast,
+anthropic,claude-opus,anthropic/claude-opus-4.8,Anthropic: Claude Opus 4.8,anthropic/claude-4.8-opus-20260528,2026-05-27,created,False,5.0,25.0,20261201,anthropic/claude-opus-5,2026-07-24,,,False,claude-opus-4.8,
+stepfun,,stepfun/step-3.7-flash,StepFun: Step 3.7 Flash,stepfun/step-3.7-flash-20260528,2026-05-28,created,False,0.2,1.15,20261201,,,,,False,step-3.7-flash,line
+minimax,minimax,minimax/minimax-m3,MiniMax: MiniMax M3,minimax/minimax-m3-20260531,2026-05-31,created,False,0.3,1.2,20261201,minimax/minimax-m3.1-flash,2026-10-19,,,False,minimax-m3,
+qwen,qwen-top,qwen/qwen3.7-plus,Qwen: Qwen3.7 Plus,qwen/qwen3.7-plus-20260602,2026-06-03,created,False,0.4,1.6,20261201,qwen/qwen3.8-max,2026-08-03,,,False,qwen3.7-plus,
+anthropic,claude-fable,anthropic/claude-fable-5,Anthropic: Claude Fable 5,anthropic/claude-5-fable-20260609,2026-06-09,created,False,10.0,50.0,20261201,anthropic/claude-fable-5.1,2026-09-01,,,False,claude-fable-5,
+moonshotai,kimi,moonshotai/kimi-k2.7-code,MoonshotAI: Kimi K2.7 Code,moonshotai/kimi-k2.7-code-20260612,2026-06-12,created,False,0.75,3.5,20261201,moonshotai/kimi-k3,2026-07-16,,,False,kimi-k2.7-code,
+z-ai,glm,z-ai/glm-5.2,Z.ai: GLM 5.2,z-ai/glm-5.2-20260616,2026-06-16,created,False,0.9156,2.8776,20261201,z-ai/glm-5.3,2026-08-18,,,False,glm-5.2,
+anthropic,claude-sonnet,anthropic/claude-sonnet-5,Anthropic: Claude Sonnet 5,anthropic/claude-sonnet-5-20260630,2026-06-30,created,False,2.0,10.0,20261201,anthropic/claude-sonnet-5.5,2026-09-28,,,False,claude-sonnet-5,
+x-ai,grok,x-ai/grok-4.5,xAI: Grok 4.5,x-ai/grok-4.5-20260708,2026-07-08,created,False,2.0,6.0,20261201,x-ai/grok-4.6,2026-08-12,,,False,grok-4.5,
+openai,gpt-flagship,openai/gpt-5.6-luna-pro,OpenAI: GPT-5.6 Luna Pro,openai/gpt-5.6-luna-pro-20260709,2026-07-09,created,False,1.0,6.0,20261201,openai/gpt-6-astra,2026-09-04,,,False,gpt-5.6-luna,
+openai,gpt-flagship,openai/gpt-5.6-luna,OpenAI: GPT-5.6 Luna,openai/gpt-5.6-luna-20260709,2026-07-09,created,False,1.0,6.0,20261201,openai/gpt-6-astra,2026-09-04,,,False,gpt-5.6-luna,
+openai,gpt-flagship,openai/gpt-5.6-terra-pro,OpenAI: GPT-5.6 Terra Pro,openai/gpt-5.6-terra-pro-20260709,2026-07-09,created,False,2.5,15.0,20261201,openai/gpt-6-astra,2026-09-04,,,False,gpt-5.6-terra,
+openai,gpt-flagship,openai/gpt-5.6-terra,OpenAI: GPT-5.6 Terra,openai/gpt-5.6-terra-20260709,2026-07-09,created,False,2.5,15.0,20261201,openai/gpt-6-astra,2026-09-04,,,False,gpt-5.6-terra,
+openai,gpt-flagship,openai/gpt-5.6-sol-pro,OpenAI: GPT-5.6 Sol Pro,openai/gpt-5.6-sol-pro-20260709,2026-07-09,created,False,5.0,30.0,20261201,openai/gpt-6-astra,2026-09-04,,,False,gpt-5.6-sol,
+openai,gpt-flagship,openai/gpt-5.6-sol,OpenAI: GPT-5.6 Sol,openai/gpt-5.6-sol-20260709,2026-07-09,created,False,5.0,30.0,20261201,openai/gpt-6-astra,2026-09-04,,,False,gpt-5.6-sol,
+moonshotai,kimi,moonshotai/kimi-k3,MoonshotAI: Kimi K3,moonshotai/kimi-k3-20260715,2026-07-16,created,False,3.0,15.0,20261201,moonshotai/kimi-k3.1-pro,2026-10-23,,,False,kimi-k3,
+google,gemini-flash,google/gemini-3.6-flash,Google: Gemini 3.6 Flash,google/gemini-3.6-flash-20260721,2026-07-21,created,False,1.5,7.5,20261201,google/gemini-3.7-flash,2026-08-13,,,False,gemini-3.6-flash,
+google,gemini-flash-lite,google/gemini-3.5-flash-lite,Google: Gemini 3.5 Flash Lite,google/gemini-3.5-flash-lite-20260721,2026-07-21,created,False,0.3,2.5,20261201,,,,,False,gemini-3.5-flash-lite,
+anthropic,claude-opus,anthropic/claude-opus-5-fast,Claude Opus 5 (Fast),anthropic/claude-opus-5-fast-20260723,2026-07-24,created,False,10.0,50.0,20260803,anthropic/claude-opus-5.5,2026-09-22,,,True,claude-opus-5-fast,
+anthropic,claude-opus,anthropic/claude-opus-5,Claude Opus 5,anthropic/claude-opus-5-20260723,2026-07-24,created,False,5.0,25.0,20261201,anthropic/claude-opus-5.5,2026-09-22,,,False,claude-opus-5,
+qwen,,qwen/qwen3.7-flash,Qwen: Qwen3.7 Flash,qwen/qwen3.7-flash-20260727,2026-07-27,created,False,0.03,0.13,20261201,,,,,False,qwen3.7-flash,line
+deepseek,deepseek-flash,deepseek/deepseek-v4-flash-0731,DeepSeek: DeepSeek V4 Flash 0731,deepseek/deepseek-v4-flash-20260731,2026-07-31,created,False,0.09,0.18,20261201,deepseek/deepseek-v4.1-flash,2026-09-10,,,False,deepseek-v4-flash,
+qwen,qwen-top,qwen/qwen3.8-max,Qwen: Qwen3.8 Max,qwen/qwen3.8-max-20260803,2026-08-03,created,False,2.0,6.0,20260902,qwen/qwen3.8-2.4t-a95b,2026-08-12,,,False,qwen3.8-max,
+deepseek,deepseek-v,deepseek/deepseek-v4-pro-0813,DeepSeek: DeepSeek V4 Pro 0813,deepseek/deepseek-v4-pro-20260813,2026-08-12,created,False,0.66,1.98,20261201,,,,,False,deepseek-v4,
+qwen,qwen-top,qwen/qwen3.8-2.4t-a95b,Qwen: Qwen3.8 2.4T A95B,qwen/qwen3.8-2.4t-a95b-20260812,2026-08-12,created,False,2.0,6.0,20261201,qwen/qwen3.8-max-0902,2026-09-03,,,False,qwen3.8-2.4t-a95b,
+x-ai,grok,x-ai/grok-4.6,SpaceXAI: Grok 4.6,x-ai/grok-4.6-20260810,2026-08-12,created,False,2.0,6.0,20261201,x-ai/grok-4.7,2026-09-21,,,False,grok-4.6,
+google,gemini-flash,google/gemini-3.7-flash,Google: Gemini 3.7 Flash,google/gemini-3.7-flash-20260813,2026-08-13,created,False,0.75,3.75,20261201,google/gemini-3.8-flash,2026-09-02,,,False,gemini-3.7-flash,
+qwen,,qwen/qwen3.8-27b,Qwen: Qwen3.8 27B,qwen/qwen3.8-27b-20260814,2026-08-14,created,False,0.425,2.55,20261201,,,,,False,qwen3.8-27b,line
+z-ai,glm,z-ai/glm-5.3,Z.ai: GLM 5.3,z-ai/glm-5.3-20260816,2026-08-18,created,False,1.4,4.4,20261201,z-ai/glm-5.3-prime,2026-09-23,,,False,glm-5.3,
+deepseek,deepseek-flash,deepseek/deepseek-v4-flash-vision-exp,DeepSeek: DeepSeek V4 Flash Vision Exp,deepseek/deepseek-v4-flash-vision-exp-20260821,2026-08-21,created,True,0.22,0.66,20261201,deepseek/deepseek-v4.1-flash,2026-09-10,,,True,deepseek-v4-flash-vision,
+qwen,,qwen/qwen3.8-flash,Qwen: Qwen3.8 Flash,qwen/qwen3.8-flash-20260826,2026-08-26,created,False,0.15,0.47,20261201,,,,,False,qwen3.8-flash,line
+z-ai,glm-small,z-ai/glm-5.3-flash,Z.ai: GLM 5.3 Flash,z-ai/glm-5.3-flash-20260826,2026-08-26,created,False,0.075,0.25,20261201,z-ai/glm-5.3-flashx,2026-09-18,,,False,glm-5.3-flash,
+anthropic,claude-fable,anthropic/claude-fable-5.1,Anthropic: Claude Fable 5.1,anthropic/claude-fable-5.1-20260831,2026-09-01,created,False,10.0,50.0,20261201,anthropic/claude-fable-5.2,2026-11-09,,,False,claude-fable-5.1,
+google,gemini-flash,google/gemini-3.8-flash,Google: Gemini 3.8 Flash,google/gemini-3.8-flash-20260902,2026-09-02,created,False,0.75,3.75,20261201,google/gemini-omni-1.1-flash,2026-11-04,,,False,gemini-3.8-flash,
+qwen,qwen-top,qwen/qwen3.8-max-0902,Qwen: Qwen3.8 Max (0902),qwen/qwen3.8-max-20260902,2026-09-03,created,False,2.0,6.0,20261201,qwen/qwen3.8-max-prime,2026-09-23,,,False,qwen3.8-max,
+openai,gpt-flagship,openai/gpt-6-astra,OpenAI: GPT-6 Astra,openai/gpt-6-astra-20260903,2026-09-04,created,False,10.0,50.0,20261201,openai/gpt-6-luna-pro,2026-09-22,,,False,gpt-6-astra,
+openai,gpt-flagship,openai/gpt-6-astra-pro,OpenAI: GPT-6 Astra Pro,openai/gpt-6-astra-pro-20260903,2026-09-04,created,False,10.0,50.0,20261201,openai/gpt-6-luna-pro,2026-09-22,,,False,gpt-6-astra,
+deepseek,deepseek-flash,deepseek/deepseek-v4.1-flash,DeepSeek: DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash-20260910,2026-09-10,created,False,0.3,1.2,20261201,,,,,False,deepseek-v4.1-flash,
+z-ai,glm-small,z-ai/glm-5.3-flashx,Z.ai: GLM 5.3 FlashX,z-ai/glm-5.3-flashx-20260918,2026-09-18,created,False,0.37,1.25,20261201,z-ai/glm-5.3-flashx-legal,2026-11-02,,,False,glm-5.3-flashx,
+qwen,,qwen/qwen3.8-omni-flash,Qwen: Qwen3.8 Omni Flash,qwen/qwen3.8-omni-flash-20260918,2026-09-21,created,False,0.15,0.47,20261201,,,,,False,qwen3.8-omni-flash,line
+x-ai,grok,x-ai/grok-4.7,SpaceXAI: Grok 4.7,x-ai/grok-4.7-20260916,2026-09-21,created,False,2.0,6.0,20261201,,,,,False,grok-4.7,
+xiaomi,,xiaomi/mimo-v2.6-pro-ultraspeed,Xiaomi: MiMo-V2.6-Pro-UltraSpeed,xiaomi/mimo-v2.6-pro-ultraspeed-20260921,2026-09-21,created,False,4.35,8.7,20261201,,,,,False,mimo-v2.6-ultraspeed,line
+xiaomi,,xiaomi/mimo-v2.6-flash,Xiaomi: MiMo-V2.6-Flash,xiaomi/mimo-v2.6-flash-20260921,2026-09-21,created,False,0.14,0.28,20261201,,,,,False,mimo-v2.6-flash,line
+xiaomi,,xiaomi/mimo-v2.6-pro,Xiaomi: MiMo-V2.6-Pro,xiaomi/mimo-v2.6-pro-20260921,2026-09-21,created,False,0.435,0.87,20261201,,,,,False,mimo-v2.6,line
+anthropic,claude-opus,anthropic/claude-opus-5.5,Anthropic: Claude Opus 5.5,anthropic/claude-opus-5.5-20260921,2026-09-22,created,False,4.0,20.0,20261201,,,,,False,claude-opus-5.5,
+openai,gpt-flagship,openai/gpt-6-luna-pro,OpenAI: GPT-6 Luna Pro,openai/gpt-6-luna-pro-20260922,2026-09-22,created,False,0.1,0.5,20261201,openai/gpt-6.1-sol-pro,2026-09-29,,,False,gpt-6-luna,
+openai,gpt-flagship,openai/gpt-6-luna,OpenAI: GPT-6 Luna,openai/gpt-6-luna-20260922,2026-09-22,created,False,0.1,0.5,20261201,openai/gpt-6.1-sol-pro,2026-09-29,,,False,gpt-6-luna,
+openai,gpt-flagship,openai/gpt-6-sol-pro,OpenAI: GPT-6 Sol Pro,openai/gpt-6-sol-pro-20260922,2026-09-22,created,False,2.0,10.0,20261201,openai/gpt-6.1-sol-pro,2026-09-29,,,False,gpt-6-sol,
+openai,gpt-flagship,openai/gpt-6-sol,OpenAI: GPT-6 Sol,openai/gpt-6-sol-20260922,2026-09-22,created,False,2.0,10.0,20261201,openai/gpt-6.1-sol-pro,2026-09-29,,,False,gpt-6-sol,
+qwen,qwen-top,qwen/qwen3.8-max-prime,Qwen: Qwen3.8 Max Prime,qwen/qwen3.8-max-prime-20260923,2026-09-23,created,False,4.0,12.0,20261201,qwen/qwen4-max,2026-11-16,,,False,qwen3.8-max-prime,
+z-ai,glm,z-ai/glm-5.3-prime,Z.ai: GLM 5.3 Prime,z-ai/glm-5.3-prime-20260921,2026-09-23,created,False,2.8,8.8,20261201,,,,,False,glm-5.3-prime,
+anthropic,claude-sonnet,anthropic/claude-sonnet-5.5,Anthropic: Claude Sonnet 5.5,anthropic/claude-sonnet-5.5-20260928,2026-09-28,created,False,2.0,10.0,20261201,,,,,False,claude-sonnet-5.5,
+openai,gpt-flagship,openai/gpt-6.1-sol-pro,OpenAI: GPT-6.1 Sol Pro,openai/gpt-6.1-sol-pro-20260929,2026-09-29,created,False,2.0,10.0,20261201,openai/gpt-6.1-terra-pro,2026-10-26,,,False,gpt-6.1-sol,
+openai,gpt-flagship,openai/gpt-6.1-sol,OpenAI: GPT-6.1 Sol,openai/gpt-6.1-sol-20260929,2026-09-29,created,False,2.0,10.0,20261201,openai/gpt-6.1-terra-pro,2026-10-26,,,False,gpt-6.1-sol,
+google,,google/gemini-nano-banana-2.1,Google: Nano Banana 2.1,google/gemini-nano-banana-2.1-20261006,2026-10-06,created,False,1.5,7.5,20261201,,,,,False,gemini-nano-banana-2.1,line
+mistralai,,mistralai/mistral-large-4-0,Mistral: Mistral Large 4,mistralai/mistral-large-4-0-20261006,2026-10-06,created,False,0.7,2.1,20261201,,,,,False,mistral-large-4-0,line
+anthropic,claude-haiku,anthropic/claude-haiku-5.5,Anthropic: Claude Haiku 5.5,anthropic/claude-haiku-5.5-20261007,2026-10-07,created,False,0.1,0.5,20261201,,,,,False,claude-haiku-5.5,
+stepfun,,stepfun/step-5-preview,StepFun: Step 5 Preview,stepfun/step-5-preview-20261008,2026-10-08,created,True,1.0,2.7,20261201,,,,,False,step-5,line
+google,gemini-argon,google/gemini-4-argon,Google: Gemini 4 Argon,google/gemini-4-argon-20261013,2026-10-13,created,False,2.0,10.0,20261201,,,,,False,gemini-4-argon,
+deepseek,deepseek-flash,deepseek/deepseek-v4.1-flash-1017,DeepSeek: DeepSeek V4.1 Flash 1017,deepseek/deepseek-v4.1-flash-20261017,2026-10-17,created,False,0.15,0.6,20261201,,,,,False,deepseek-v4.1-flash,
+minimax,minimax,minimax/minimax-m3.1-flash,MiniMax: MiniMax M3.1 Flash,minimax/minimax-m3.1-flash-20261019,2026-10-19,created,False,0.075,0.3,20261201,,,,,False,minimax-m3.1-flash,
+moonshotai,kimi,moonshotai/kimi-k3.1-pro,MoonshotAI: Kimi K3.1 Pro,moonshotai/kimi-k3.1-pro-20261023,2026-10-23,created,False,2.0,10.0,20261201,,,,,False,kimi-k3.1,
+openai,gpt-flagship,openai/gpt-6.1-terra-pro,OpenAI: GPT-6.1 Terra Pro,openai/gpt-6.1-terra-pro-20261026,2026-10-26,created,False,1.0,5.0,20261201,openai/gpt-6.2-astra-pro,2026-11-17,,,False,gpt-6.1-terra,
+openai,gpt-flagship,openai/gpt-6.1-terra,OpenAI: GPT-6.1 Terra,openai/gpt-6.1-terra-20261026,2026-10-26,created,False,1.0,5.0,20261201,openai/gpt-6.2-astra-pro,2026-11-17,,,False,gpt-6.1-terra,
+z-ai,glm-small,z-ai/glm-5.3-flashx-legal,Z.ai: GLM 5.3 FlashX Legal,z-ai/glm-5.3-flashx-legal-20261102,2026-11-02,created,False,0.37,1.25,20261201,,,,,False,glm-5.3-flashx-legal,
+google,gemini-flash,google/gemini-omni-1.1-flash,Google: Gemini Omni 1.1 Flash,google/gemini-omni-1.1-flash-20260911,2026-11-04,created,False,1.5,9.0,20261201,google/gemini-omni-1.2-flash,2026-11-05,,,False,gemini-omni-1.1-flash,
+google,gemini-flash,google/gemini-omni-1.2-flash,Google: Gemini Omni 1.2 Flash,google/gemini-omni-1.2-flash-20261105,2026-11-05,created,False,1.5,9.0,20261201,,,,,False,gemini-omni-1.2-flash,
+anthropic,claude-fable,anthropic/claude-fable-5.2,Anthropic: Claude Fable 5.2,anthropic/claude-fable-5.2-20261109,2026-11-09,created,False,8.0,40.0,20261201,,,,,False,claude-fable-5.2,
+google,gemini-carbon,google/gemini-4-carbon,Google: Gemini 4 Carbon,google/gemini-4-carbon-20261110,2026-11-10,created,False,4.0,20.0,20261201,,,,,False,gemini-4-carbon,
+google,,google/gemini-4-hydrogen,Google: Gemini 4 Hydrogen,google/gemini-4-hydrogen-20261112,2026-11-12,created,False,1.5,7.5,20261201,,,,,False,gemini-4-hydrogen,line
+qwen,qwen-top,qwen/qwen4-max,Qwen: Qwen4 Max,qwen/qwen4-max-20261115,2026-11-16,created,False,1.425,4.275,20261201,,,,,False,qwen4-max,
+openai,gpt-flagship,openai/gpt-6.2-astra-pro,OpenAI: GPT-6.2 Astra Pro,openai/gpt-6.2-astra-pro-20261117,2026-11-17,created,False,8.0,40.0,20261201,,,,,False,gpt-6.2-astra,
+openai,gpt-flagship,openai/gpt-6.2-astra,OpenAI: GPT-6.2 Astra,openai/gpt-6.2-astra-20261117,2026-11-17,created,False,8.0,40.0,20261201,,,,,False,gpt-6.2-astra,
+openai,gpt-flagship,openai/gpt-6.2-sol-pro,OpenAI: GPT-6.2 Sol Pro,openai/gpt-6.2-sol-pro-20261117,2026-11-17,created,False,2.0,10.0,20261201,,,,,False,gpt-6.2-sol,
+openai,gpt-flagship,openai/gpt-6.2-sol,OpenAI: GPT-6.2 Sol,openai/gpt-6.2-sol-20261117,2026-11-17,created,False,2.0,10.0,20261201,,,,,False,gpt-6.2-sol,
+google,gemini-neon,google/gemini-4-neon,Google: Gemini 4 Neon,google/gemini-4-neon-20261118,2026-11-18,created,False,3.0,15.0,20261201,,,,,False,gemini-4-neon,
+mistralai,,mistralai/pixtral-large-2502,Mistral: Pixtral Large 2502,mistralai/pixtral-large-2502,2026-11-20,created,False,2.0,6.0,20261201,,,,,False,pixtral-large,line
+xiaomi,,xiaomi/mimo-v2.6-flash-mopd,Xiaomi: MiMo-V2.6-Flash-MOPD,xiaomi/mimo-v2.6-flash-mopd-20260927,2026-11-23,created,False,0.5,1.0,20261201,,,,,False,mimo-v2.6-flash-mopd,line
+stepfun,,stepfun/step-5,StepFun: Step 5,stepfun/step-5-20261130,2026-11-30,created,False,1.0,2.7,20261201,,,,,False,step-5,line
+amazon,,amazon/ergo-1.0,Amazon Ergo,amazon/ergo-1.0-20261201,2026-12-01,created,False,1.0,3.0,20261201,,,,,False,ergo-1.0,line
