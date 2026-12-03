@@ -11,7 +11,7 @@ How long does a frontier large language model earn revenue after its peak? How m
 | Tag | Contents | Status |
 |---|---|---|
 | `prereg-v0.1-disclosure` | [`preregistration/01_disclosure_of_data_already_examined.md`](preregistration/01_disclosure_of_data_already_examined.md): every dataset examined in the feasibility pilot before registration. Analyses of those data are exploratory; data pulled after this release are confirmatory. | Released 2026-12-03, [10.5281/zenodo.24766800](https://doi.org/10.5281/zenodo.24766800) |
-| `prereg-v0.1.1-disclosure` | Wording correction to v0.1: removes an institutional affiliation from the README byline and rewords one "not examined" item in the disclosure note. The list of data examined is unchanged, and v0.1 remains the timestamp of record. | Released 2026-12-03 |
+| `prereg-v0.1.1-disclosure` | Wording correction to v0.1: removes an institutional affiliation from the README byline and rewords one "not examined" item in the disclosure note. The list of data examined is unchanged, and v0.1 remains the timestamp of record. | Released 2026-12-03, [10.5281/zenodo.24767029](https://doi.org/10.5281/zenodo.24767029) |
 | `prereg-v1.0` | Hypotheses, pre-registered ranges, estimators, sample rules and analysis plan; cites the v0.1 DOI | Planned |
 | `data-v1.0` | Public panel dataset (prices, token demand, training costs, release calendar) | Planned |
 | `paper-v1.0` | Working paper and replication code | Planned |
