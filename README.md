@@ -21,8 +21,10 @@ How long does a frontier large language model earn revenue after its peak? How m
 | Path | What it is |
 |---|---|
 | `preregistration/` | Disclosure note and the pre-registration draft (the draft is a work in progress until `prereg-v1.0`) |
+| `collector/run_daily.sh` | Daily run (cron 06:17 UTC and after reboot): the four steps below, then `health_check.py` (writes `data/HEALTH.txt`) |
 | `collector/collect_daily.py` | Daily forward collector: OpenRouter model catalog and prices, OpenRouter rankings data blocks, Ramp AI Index |
-| `collector/backfill_datasets.py` | Backfill from OpenRouter's documented Datasets API (top 50 models a day from 2025-01-01; category series) |
+| `collector/backfill_datasets.py` | Backfill and daily extension from OpenRouter's documented Datasets API (top 50 models a day from 2025-01-01; tool-calling and category series) |
+| `collector/pull_artificial_analysis.py` | Daily snapshot of Artificial Analysis model data (release dates, indices, prices, speed) |
 | `calendar/` | Release calendar builder and derived tables: listing dates, product lines, same-lab successors, stealth endpoints |
 | `pilot/` | Exploratory pilot: half-lives from archived rankings, own-successor vs rival decomposition, OpenRouter vs Ramp check, power and retrodesign |
 
@@ -31,7 +33,7 @@ Raw third-party captures (Internet Archive copies of OpenRouter and Ramp pages) 
 ## Data sources and citation
 
 - OpenRouter usage data: "Source: OpenRouter (openrouter.ai/rankings), as of {date}" (Datasets API data are CC BY 4.0).
-- Ramp AI Index (ramp.com/data/ai-index); Epoch AI model data (epoch.ai/data); Internet Archive Wayback Machine.
+- Artificial Analysis (artificialanalysis.ai); Ramp AI Index (ramp.com/data/ai-index); Epoch AI model data (epoch.ai/data); Internet Archive Wayback Machine.
 
 ## License
 

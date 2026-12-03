@@ -31,7 +31,8 @@ import urllib.parse
 import urllib.request
 
 BASE = "https://openrouter.ai/api/v1/datasets/"
-CATEGORIES = ["programming", "roleplay", "marketing", "seo", "technology", "science", "translation",
+CATEGORIES = ["programming", "roleplay", "marketing",  # "seo" returns 400 (not offered)
+              "technology", "science", "translation",
               "legal", "finance", "health", "trivia", "academia"]
 MODALITIES = ["tool_calling"]
 
