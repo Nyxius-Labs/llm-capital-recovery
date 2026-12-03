@@ -8,6 +8,7 @@ authors:
     given-names: Jacob
 type: software
 license: MIT
+doi: "10.5281/zenodo.24766799"
 repository-code: "https://github.com/Nyxius-Labs/llm-capital-recovery"
 keywords:
   - large language models

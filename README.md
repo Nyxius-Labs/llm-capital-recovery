@@ -1,5 +1,7 @@
 # Price Decline, Demand Decay, and Capital Recovery in the Frontier LLM Market
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24766799.svg)](https://doi.org/10.5281/zenodo.24766799)
+
 Brandon Yee and Jacob Crainic · proposed in collaboration with the Stanford Digital Economy Lab
 
 How long does a frontier large language model earn revenue after its peak? How much of the demand it loses goes to rival labs rather than to its own lab's next model? And does that revenue cover what the model cost to train? This repository holds the project's pre-registration, the code for the data collection and the feasibility pilot, and the derived tables. Each milestone is a GitHub release archived on Zenodo, which records the date independently and assigns a DOI.
@@ -8,7 +10,7 @@ How long does a frontier large language model earn revenue after its peak? How m
 
 | Tag | Contents | Status |
 |---|---|---|
-| `prereg-v0.1-disclosure` | [`preregistration/01_disclosure_of_data_already_examined.md`](preregistration/01_disclosure_of_data_already_examined.md): every dataset examined in the feasibility pilot before registration. Analyses of those data are exploratory; data pulled after this release are confirmatory. | Next |
+| `prereg-v0.1-disclosure` | [`preregistration/01_disclosure_of_data_already_examined.md`](preregistration/01_disclosure_of_data_already_examined.md): every dataset examined in the feasibility pilot before registration. Analyses of those data are exploratory; data pulled after this release are confirmatory. | Released 2026-12-03, [10.5281/zenodo.24766800](https://doi.org/10.5281/zenodo.24766800) |
 | `prereg-v1.0` | Hypotheses, pre-registered ranges, estimators, sample rules and analysis plan; cites the v0.1 DOI | Planned |
 | `data-v1.0` | Public panel dataset (prices, token demand, training costs, release calendar) | Planned |
 | `paper-v1.0` | Working paper and replication code | Planned |
@@ -32,4 +34,4 @@ Raw third-party captures (Internet Archive copies of OpenRouter and Ramp pages) 
 
 ## License
 
-Code: MIT ([LICENSE](LICENSE)). Documents and derived tables: CC BY 4.0 ([LICENSE-docs](LICENSE-docs)). Cite with [CITATION.cff](CITATION.cff) or the Zenodo DOI of the release you use.
+Code: MIT ([LICENSE](LICENSE)). Documents and derived tables: CC BY 4.0 ([LICENSE-docs](LICENSE-docs)). Cite with [CITATION.cff](CITATION.cff) or the Zenodo DOI of the release you use. All versions: [10.5281/zenodo.24766799](https://doi.org/10.5281/zenodo.24766799).
